@@ -1,0 +1,25 @@
+{
+  "run_id": "run_05",
+  "label": "Friday business-day cycle (2026-05-01): account review, priority queue, automation check-in, off-hours health alert, biweekly intervention measurement (from run_04's design)",
+  "elapsed_seconds": 0.01,
+  "accounts_reviewed": 18,
+  "critical_accounts": 4,
+  "portfolio_patterns_found": 2,
+  "top_priority_accounts": [
+    "A008",
+    "A014",
+    "A005",
+    "A017",
+    "A004"
+  ],
+  "tickets_processed": 1,
+  "tickets_escalated": 0,
+  "guardrail_overrides_tickets": 0,
+  "checkin_processed": "C005",
+  "quality_outputs_reviewed": 0,
+  "quality_flagged_for_correction": 0,
+  "intervention_designed": null,
+  "intervention_measured": "IV-A014-A010",
+  "intervention_verdict": "worked",
+  "offhours_events_processed": 2
+}

@@ -1,0 +1,24 @@
+{
+  "account_id": "A013",
+  "two_year_trajectory_summary": "Over the trailing ~2 years, Mosaic Labs usage trend has been growing, currently at health score 91 (was 89). 40 tickets and 24 check-in calls on record.",
+  "recurring_themes": [
+    "champion transition (7 tickets over 2 years)",
+    "onboarding friction (7 tickets over 2 years)",
+    "renewal/usage review (5 tickets over 2 years)"
+  ],
+  "key_inflection_points": [
+    "Most recent quarter: health moved from 89 to 91."
+  ],
+  "expansion_readiness": {
+    "score": 40,
+    "rationale": "Expansion signal on file: medium; NPS 10."
+  },
+  "renewal_strategy": "Renewal 2026-09-10: lead with champion transition resolution proof points.",
+  "relationship_health": "Stable",
+  "recommended_90_day_playbook": [
+    "Week 1-2: Executive relationship check-in referencing full account history, not just this quarter.",
+    "Week 3-6: Address top recurring theme with a dedicated remediation or enablement plan.",
+    "Week 7-12: Revisit expansion/renewal conversation with a 2-year value narrative."
+  ],
+  "confidence": 0.8
+}

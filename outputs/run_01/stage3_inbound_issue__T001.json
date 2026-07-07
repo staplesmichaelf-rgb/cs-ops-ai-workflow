@@ -1,0 +1,21 @@
+{
+  "ticket_id": "T001",
+  "llm_route": "escalation",
+  "final_route": "escalation",
+  "guardrail_overridden": false,
+  "guardrail_reason": "High severity + negative/concerned sentiment; High-value account ($240,000) with High severity ticket",
+  "triage": {
+    "ticket_id": "T001",
+    "route": "escalation",
+    "rationale": "severity=High, sentiment=frustrated, issue='Executive sponsor says implementation is blocked by SSO failures'",
+    "draft_reply": ""
+  },
+  "escalation_packet": {
+    "ticket_id": "T001",
+    "root_cause_hypothesis": "Likely continuation of prior issue: Support confirmed recurring SSO error for admin users",
+    "urgency_justification": "High severity, frustrated sentiment, account contract value $240000; prior open follow-up: CSM to coordinate technical escalation",
+    "recommended_resolution_path": "Engage Engineering within 24 hours; confirm root cause and commit to a dated fix.",
+    "suggested_owner": "Engineering",
+    "customer_holding_message": "We understand the urgency on 'Executive sponsor says implementation is blocked by SSO failures' and have escalated internally; you'll have a concrete update within 24 hours."
+  }
+}

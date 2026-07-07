@@ -1,0 +1,15 @@
+{
+  "account_id": "A001",
+  "event": {
+    "account_id": "A001",
+    "drop_pct": 22.6,
+    "first_active_users": 106,
+    "last_active_users": 82,
+    "detected_at": "2026-04-27T02:14:00Z"
+  },
+  "llm_route": "scheduled_follow_up",
+  "final_route": "scheduled_follow_up",
+  "guardrail_overridden": false,
+  "guardrail_reason": "No guardrail triggered",
+  "escalation_packet": null
+}

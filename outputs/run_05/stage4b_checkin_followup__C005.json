@@ -1,0 +1,21 @@
+{
+  "intake_note": "Call covered: Automation limits, premium use cases. Customer confirmed current status matches account notes ('Strong adoption; potential premium-feature expansion'). No new blockers raised beyond what's on file; customer wants a written follow-up summarizing next steps and a firm date.",
+  "followup": {
+    "checkin_id": "C005",
+    "status_review": "Reviewed Premium automation exploration topics; customer confirmed status aligns with account record. Prior open item ('Send premium automation options') discussed.",
+    "guidance_given": "Recommended concrete next step tied to Automation limits, premium use cases; set expectation for written follow-up within 3 business days.",
+    "follow_up_items": [
+      "Send written recap covering: Automation limits, premium use cases",
+      "Confirm resolution of prior item: Send premium automation options"
+    ],
+    "carried_forward_from_prior": [
+      "Send premium automation options"
+    ],
+    "next_step_owner": "Riley Patel",
+    "next_step_due": "3 business days"
+  },
+  "continuity_check": {
+    "ok": true,
+    "reason": "keyword_overlap=['premium', 'automation', 'options']"
+  }
+}

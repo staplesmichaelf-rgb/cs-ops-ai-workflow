@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T009",
+  "llm_route": "scheduled_follow_up",
+  "final_route": "scheduled_follow_up",
+  "guardrail_overridden": false,
+  "guardrail_reason": "No guardrail triggered",
+  "triage": {
+    "ticket_id": "T009",
+    "route": "scheduled_follow_up",
+    "rationale": "severity=Medium, sentiment=neutral, issue='Platform team asks for update on integration roadmap'",
+    "draft_reply": ""
+  },
+  "escalation_packet": null
+}

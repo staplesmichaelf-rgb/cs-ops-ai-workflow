@@ -1,0 +1,20 @@
+{
+  "output_id": "O005",
+  "review": {
+    "output_id": "O005",
+    "standard_scores": {
+      "QS002": {
+        "result": "pass",
+        "reason": "Gives concrete steps/timing."
+      },
+      "QS004": {
+        "result": "pass",
+        "reason": "Concise and professional."
+      }
+    },
+    "overall_verdict": "approve",
+    "route": "auto_approve"
+  },
+  "guardrail_overridden": false,
+  "correction": null
+}

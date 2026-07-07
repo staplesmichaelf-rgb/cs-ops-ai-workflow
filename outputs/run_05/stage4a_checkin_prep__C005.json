@@ -1,0 +1,16 @@
+{
+  "checkin_id": "C005",
+  "prior_context_summary": "Last call (2026-04-22): Automation review. Open follow-up: Send premium automation options",
+  "key_talking_points": [
+    "Automation limits, premium use cases",
+    "1 open ticket(s): Customer asks about premium automation feature limits"
+  ],
+  "risks_to_address": [
+    "Unresolved from last call (2026-04-22): Budget approval needed"
+  ],
+  "recommended_agenda": [
+    "Automation limits, premium use cases",
+    "Confirm status of: Send premium automation options",
+    "Agree next step + owner + date"
+  ]
+}

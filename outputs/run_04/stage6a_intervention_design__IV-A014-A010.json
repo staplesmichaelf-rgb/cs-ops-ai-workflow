@@ -1,0 +1,19 @@
+{
+  "intervention_id": "IV-A014-A010",
+  "target_pattern": "Reporting/dashboard adoption complaints clustering across Mid-Market accounts",
+  "accounts_affected": [
+    "A014",
+    "A010",
+    "A001"
+  ],
+  "root_cause_hypothesis": "3 accounts opened tickets referencing dashboard/reporting/export issues in the last 30 days, matching declining usage trend on the same accounts.",
+  "action_plan": [
+    "Product: ship a same-week diagnostic on the reporting/export pipeline for affected accounts.",
+    "CSM: proactive outreach within 3 business days referencing the specific export/dashboard issue on file.",
+    "CSM: offer a live data-refresh walkthrough for the two lowest-health accounts in the cluster.",
+    "Support: tag all related tickets to a single root-cause thread so fixes are communicated once, consistently."
+  ],
+  "success_metric": "Open reporting/export tickets for affected accounts drop by >= 50% and active_users trend flips from declining to flat/growing within 2 weeks.",
+  "measurement_date": "2 weeks from deployment (next biweekly cycle)",
+  "owner": "Morgan Lee (Segment lead)"
+}

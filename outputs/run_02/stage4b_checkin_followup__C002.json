@@ -1,0 +1,21 @@
+{
+  "intake_note": "Call covered: ROI summary, adoption proof, renewal risk. Customer confirmed current status matches account notes ('Renewal soon; exec sponsor requested usage review'). No new blockers raised beyond what's on file; customer wants a written follow-up summarizing next steps and a firm date.",
+  "followup": {
+    "checkin_id": "C002",
+    "status_review": "Reviewed Renewal value review topics; customer confirmed status aligns with account record. Prior open item ('Prepare renewal value snapshot') discussed.",
+    "guidance_given": "Recommended concrete next step tied to ROI summary, adoption proof, renewal risk; set expectation for written follow-up within 3 business days.",
+    "follow_up_items": [
+      "Send written recap covering: ROI summary, adoption proof, renewal risk",
+      "Confirm resolution of prior item: Prepare renewal value snapshot"
+    ],
+    "carried_forward_from_prior": [
+      "Prepare renewal value snapshot"
+    ],
+    "next_step_owner": "Morgan Lee",
+    "next_step_due": "3 business days"
+  },
+  "continuity_check": {
+    "ok": true,
+    "reason": "keyword_overlap=['prepare', 'renewal', 'value', 'snapshot']"
+  }
+}

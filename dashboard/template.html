@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CS Operations Dashboard</title>
+<style>
+  :root {
+    --bg: #f4f6f9; --panel: #ffffff; --border: #e2e6ec; --text: #1c2530; --text-muted: #6b7686;
+    --blue: #2456c9; --blue-light: #e8eefc; --green: #1f9d55; --green-light: #e7f7ee;
+    --amber: #b8860b; --amber-light: #fdf3e0; --red: #c0392b; --red-light: #fbe9e7;
+    --slate: #48586b; --shadow: 0 1px 3px rgba(20,30,50,0.08);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         background: var(--bg); color: var(--text); font-size: 14px; }
+  header { background: linear-gradient(135deg, #17233d, #2456c9); color: #fff; padding: 22px 32px; }
+  header h1 { margin: 0; font-size: 21px; font-weight: 650; }
+  header p { margin: 4px 0 0; color: #cfe0ff; font-size: 13px; }
+  .header-top { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+  #refresh-btn { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.4);
+                 padding: 6px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 650; cursor: pointer; }
+  #refresh-btn:hover { background: rgba(255,255,255,0.22); }
+  #refresh-btn:disabled { opacity: 0.6; cursor: wait; }
+  #refresh-status { font-size: 12px; color: #cfe0ff; }
+  nav { display: flex; gap: 2px; background: #17233d; padding: 0 28px; overflow-x: auto; }
+  nav button { background: transparent; border: none; color: #b9c6de; padding: 12px 16px; font-size: 13.5px;
+               font-weight: 600; cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; }
+  nav button:hover { color: #fff; }
+  nav button.active { color: #fff; border-bottom-color: #5b8dfc; }
+  main { padding: 24px 32px 60px; max-width: 1320px; margin: 0 auto; }
+  .tab { display: none; }
+  .tab.active { display: block; }
+  .grid { display: grid; gap: 16px; }
+  .grid-4 { grid-template-columns: repeat(4, 1fr); }
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid-2 { grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: 1000px) { .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr 1fr; } }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px;
+          box-shadow: var(--shadow); }
+  .stat-card .label { font-size: 12px; color: var(--text-muted); font-weight: 600; text-transform: uppercase;
+                       letter-spacing: .03em; }
+  .stat-card .value { font-size: 28px; font-weight: 700; margin-top: 4px; }
+  .stat-card .sub { font-size: 12.5px; color: var(--text-muted); margin-top: 2px; }
+  h2.section-title { font-size: 17px; margin: 28px 0 12px; color: var(--slate); }
+  h2.section-title:first-child { margin-top: 0; }
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border-radius: 10px; overflow: hidden;
+          box-shadow: var(--shadow); }
+  th, td { text-align: left; padding: 9px 12px; font-size: 13px; border-bottom: 1px solid var(--border); }
+  th { background: #f8f9fc; color: var(--slate); font-weight: 650; font-size: 11.5px; text-transform: uppercase;
+       letter-spacing: .02em; position: sticky; top: 0; }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: #fafbfd; }
+  .badge { display: inline-block; padding: 2px 9px; border-radius: 20px; font-size: 11.5px; font-weight: 650; }
+  .badge-critical, .badge-escalation, .badge-fail { background: var(--red-light); color: var(--red); }
+  .badge-watch, .badge-scheduled_follow_up, .badge-route_for_correction { background: var(--amber-light); color: var(--amber); }
+  .badge-healthy, .badge-immediate_resolution, .badge-auto_approve, .badge-pass, .badge-worked { background: var(--green-light); color: var(--green); }
+  .badge-escalate_rewrite { background: var(--red-light); color: var(--red); }
+  .badge-neutral { background: #eef1f6; color: var(--slate); }
+  .pill-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .filter-pill { padding: 5px 12px; border-radius: 20px; border: 1px solid var(--border); background: #fff;
+                 font-size: 12.5px; font-weight: 600; cursor: pointer; color: var(--slate); }
+  .filter-pill.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+  details { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; margin-bottom: 10px;
+            box-shadow: var(--shadow); }
+  summary { padding: 12px 16px; cursor: pointer; font-weight: 600; display: flex; justify-content: space-between;
+            align-items: center; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary .meta { font-weight: 500; color: var(--text-muted); font-size: 12.5px; margin-left: 10px; }
+  .details-body { padding: 0 16px 16px; font-size: 13.5px; line-height: 1.55; }
+  .details-body .field { margin-bottom: 10px; }
+  .details-body .field-label { font-weight: 650; color: var(--slate); font-size: 11.5px; text-transform: uppercase;
+                                letter-spacing: .02em; margin-bottom: 2px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .bar-label { width: 260px; font-size: 12.5px; flex-shrink: 0; }
+  .bar-track { flex: 1; background: #eef1f6; border-radius: 6px; height: 20px; position: relative; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 6px; background: linear-gradient(90deg, #2456c9, #5b8dfc); }
+  .bar-fill.warn { background: linear-gradient(90deg, #b8860b, #e0a92e); }
+  .bar-fill.danger { background: linear-gradient(90deg, #c0392b, #e0574a); }
+  .bar-val { width: 90px; text-align: right; font-size: 12.5px; font-weight: 650; flex-shrink: 0; }
+  .quote { background: var(--blue-light); border-left: 3px solid var(--blue); padding: 10px 14px; border-radius: 6px;
+           font-size: 13.5px; margin: 10px 0; }
+  .flag-yes { color: var(--green); font-weight: 700; }
+  .flag-no { color: var(--red); font-weight: 700; }
+  .muted { color: var(--text-muted); }
+  code.tiny { background: #eef1f6; padding: 1px 5px; border-radius: 4px; font-size: 11.5px; }
+  .empty-state { text-align: center; padding: 40px; color: var(--text-muted); }
+  ul.tight { margin: 6px 0; padding-left: 18px; }
+  ul.tight li { margin-bottom: 3px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <button id="refresh-btn" title="Reload the latest workflow run data">&#8635; Refresh Data</button>
+    <span id="refresh-status"></span>
+  </div>
+  <h1>Customer Success Operations Dashboard</h1>
+  <p id="header-sub">Loading...</p>
+</header>
+
+<nav id="tabs">
+  <button data-tab="overview" class="active">Overview</button>
+  <button data-tab="portfolio">Portfolio Health</button>
+  <button data-tab="priority">Priority Queue</button>
+  <button data-tab="issues">Inbound Issues &amp; Escalations</button>
+  <button data-tab="checkins">Check-Ins</button>
+  <button data-tab="quality">Quality Review</button>
+  <button data-tab="interventions">Interventions</button>
+  <button data-tab="premium">Premium Deep-Dives</button>
+  <button data-tab="economics">Token &amp; Cost Economics</button>
+</nav>
+
+<main>
+  <div id="tab-overview" class="tab active"></div>
+  <div id="tab-portfolio" class="tab"></div>
+  <div id="tab-priority" class="tab"></div>
+  <div id="tab-issues" class="tab"></div>
+  <div id="tab-checkins" class="tab"></div>
+  <div id="tab-quality" class="tab"></div>
+  <div id="tab-interventions" class="tab"></div>
+  <div id="tab-premium" class="tab"></div>
+  <div id="tab-economics" class="tab"></div>
+</main>
+
+<script>
+let DATA = /*__EMBEDDED_DASHBOARD_DATA__*/null;
+
+function fmtMoney(n, decimals) {
+  if (n === null || n === undefined) return "n/a";
+  return "$" + Number(n).toLocaleString(undefined, {minimumFractionDigits: decimals ?? 2, maximumFractionDigits: decimals ?? 2});
+}
+function fmtPct(n) { return (n * 100).toFixed(1) + "%"; }
+function esc(s) { return (s ?? "").toString().replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function badge(text, cls) { return `<span class="badge badge-${cls}">${esc(text)}</span>`; }
+function riskBadge(tier) { return badge(tier, tier === "critical" ? "critical" : tier === "watch" ? "watch" : "healthy"); }
+function routeBadge(route) { return badge((route||"").replace(/_/g," "), route); }
+function verdictBadge(v) {
+  const cls = v === "worked" ? "worked" : v === "partial" ? "watch" : v === "did_not_work" ? "critical" : "neutral";
+  return badge(v, cls);
+}
+
+function renderAll() {
+  document.getElementById("header-sub").textContent =
+    `${DATA.portfolio.total_accounts}-account sample portfolio (representing a ${DATA.portfolio.target_scale}-account production book) · ` +
+    `${DATA.token_economics.log_total_calls} measured LLM calls logged · ` +
+    `Recommended annual cost ${fmtMoney(DATA.token_economics.recommended_total)} (${fmtPct(DATA.token_economics.utilization)} of $50,000 budget)`;
+  renderOverview();
+  renderPortfolio();
+  renderPriority();
+  renderIssues();
+  renderCheckins();
+  renderQuality();
+  renderInterventions();
+  renderPremium();
+  renderEconomics();
+}
+
+async function load() {
+  if (!DATA) {
+    const res = await fetch("dashboard_data.json");
+    DATA = await res.json();
+  }
+  renderAll();
+}
+
+async function refreshData() {
+  const btn = document.getElementById("refresh-btn");
+  const status = document.getElementById("refresh-status");
+  const originalLabel = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = "↻ Refreshing...";
+  status.textContent = "";
+  try {
+    // Cache-busted fetch of the latest aggregated run data. Only works when
+    // this page is served over http(s) (e.g. `python3 -m http.server`) --
+    // browsers block fetch() of local files under file://, and a static
+    // HTML page cannot itself re-run the Python pipeline. If this page was
+    // opened via file://, re-run `python3 dashboard/build_dashboard_data.py`
+    // after your next workflow run and reload the page to pick up new data.
+    const res = await fetch("dashboard_data.json?t=" + Date.now(), { cache: "no-store" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    DATA = await res.json();
+    renderAll();
+    status.textContent = "Refreshed at " + new Date().toLocaleTimeString();
+    status.style.color = "#9be29b";
+  } catch (err) {
+    status.textContent = "Live refresh needs this page served over http(s) (see README) or a rebuild via " +
+      "`python3 dashboard/build_dashboard_data.py` + page reload. (" + err.message + ")";
+    status.style.color = "#ffd27a";
+  } finally {
+    btn.disabled = false;
+    btn.textContent = originalLabel;
+  }
+}
+document.getElementById("refresh-btn").addEventListener("click", refreshData);
+
+function renderOverview() {
+  const p = DATA.portfolio;
+  const te = DATA.token_economics;
+  const escalated = DATA.tickets.filter(t => t.final_route === "escalation").length;
+  const overridden = DATA.tickets.filter(t => t.guardrail_overridden).length;
+  const flagged = DATA.quality_reviews.filter(r => r.review && r.review.route !== "auto_approve").length;
+  const el = document.getElementById("tab-overview");
+  el.innerHTML = `
+    <h2 class="section-title">Executive Summary</h2>
+    <div class="grid grid-4">
+      <div class="card stat-card"><div class="label">Critical-risk accounts</div>
+        <div class="value" style="color:var(--red)">${p.counts.critical || 0}</div>
+        <div class="sub">of ${p.total_accounts} reviewed today</div></div>
+      <div class="card stat-card"><div class="label">Tickets escalated</div>
+        <div class="value" style="color:var(--amber)">${escalated}</div>
+        <div class="sub">of ${DATA.tickets.length} processed this week (${overridden} via safety-net override)</div></div>
+      <div class="card stat-card"><div class="label">Outputs flagged for correction</div>
+        <div class="value" style="color:var(--amber)">${flagged}</div>
+        <div class="sub">of ${DATA.quality_reviews.length} reviewed this week</div></div>
+      <div class="card stat-card"><div class="label">Annual token budget used</div>
+        <div class="value" style="color:var(--blue)">${fmtPct(te.utilization)}</div>
+        <div class="sub">${fmtMoney(te.recommended_total)} of ${fmtMoney(te.budget,0)}</div></div>
+    </div>
+
+    <h2 class="section-title">Portfolio Health Mix</h2>
+    <div class="card">
+      <div class="bar-row"><div class="bar-label">Critical (${p.counts.critical||0})</div>
+        <div class="bar-track"><div class="bar-fill danger" style="width:${(p.counts.critical||0)/p.total_accounts*100}%"></div></div>
+        <div class="bar-val">${((p.counts.critical||0)/p.total_accounts*100).toFixed(0)}%</div></div>
+      <div class="bar-row"><div class="bar-label">Watch (${p.counts.watch||0})</div>
+        <div class="bar-track"><div class="bar-fill warn" style="width:${(p.counts.watch||0)/p.total_accounts*100}%"></div></div>
+        <div class="bar-val">${((p.counts.watch||0)/p.total_accounts*100).toFixed(0)}%</div></div>
+      <div class="bar-row"><div class="bar-label">Healthy (${p.counts.healthy||0})</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${(p.counts.healthy||0)/p.total_accounts*100}%"></div></div>
+        <div class="bar-val">${((p.counts.healthy||0)/p.total_accounts*100).toFixed(0)}%</div></div>
+    </div>
+
+    <h2 class="section-title">Portfolio-Level Patterns Detected</h2>
+    <div class="card">
+      <p>${esc(DATA.patterns.summary || "No summary available.")}</p>
+      ${(DATA.patterns.patterns||[]).map(pt => `
+        <div class="quote">
+          <strong>${esc(pt.pattern)}</strong><br>
+          <span class="muted">Accounts affected: ${(pt.accounts_affected||[]).join(", ")}</span><br>
+          ${esc(pt.evidence)}<br>
+          <em>Suggested next step: ${esc(pt.suggested_next_step)}</em>
+        </div>`).join("") || "<p class='muted'>None detected today.</p>"}
+    </div>
+
+    <h2 class="section-title">This Week at a Glance</h2>
+    <table>
+      <thead><tr><th>Run</th><th>Label</th><th>Critical</th><th>Tickets</th><th>Escalated</th><th>Check-in</th><th>QA reviewed</th><th>Intervention</th></tr></thead>
+      <tbody>
+        ${DATA.run_summaries.map(r => `
+          <tr>
+            <td><code class="tiny">${esc(r.run_id)}</code></td>
+            <td>${esc(r.label)}</td>
+            <td>${r.critical_accounts}</td>
+            <td>${r.tickets_processed}</td>
+            <td>${r.tickets_escalated}</td>
+            <td>${esc(r.checkin_processed || "-")}</td>
+            <td>${r.quality_outputs_reviewed}</td>
+            <td>${r.intervention_designed || r.intervention_measured ? (r.intervention_verdict || "designed") : "-"}</td>
+          </tr>`).join("")}
+      </tbody>
+    </table>
+  `;
+}
+
+function renderPortfolio() {
+  const el = document.getElementById("tab-portfolio");
+  let currentFilter = "all";
+  function table(filter) {
+    const rows = DATA.portfolio.accounts.filter(a => filter === "all" || a.risk_tier === filter);
+    return `
+      <table>
+        <thead><tr><th>Account</th><th>Segment</th><th>CSM</th><th>Health</th><th>Trend</th><th>Risk</th>
+          <th>Primary Driver</th><th>Recommended Action</th><th>Renewal</th><th>Expansion</th></tr></thead>
+        <tbody>
+          ${rows.map(a => `
+            <tr>
+              <td><strong>${esc(a.account_name)}</strong><br><span class="muted">${esc(a.account_id)} · $${a.contract_value.toLocaleString()}</span></td>
+              <td>${esc(a.segment)}</td>
+              <td>${esc(a.csm_owner)}</td>
+              <td>${a.current_health_score} <span class="muted">(was ${a.previous_health_score})</span></td>
+              <td>${esc(a.product_usage_trend)}</td>
+              <td>${riskBadge(a.risk_tier)}</td>
+              <td>${esc(a.primary_driver)}</td>
+              <td>${esc(a.recommended_action)}</td>
+              <td>${esc(a.renewal_date)}</td>
+              <td>${a.expansion_flag ? '<span class="flag-yes">Yes</span>' : '<span class="muted">-</span>'}</td>
+            </tr>`).join("")}
+        </tbody>
+      </table>`;
+  }
+  function render() {
+    el.innerHTML = `
+      <h2 class="section-title">Account Portfolio Health (daily review output)</h2>
+      <div class="pill-row" id="portfolio-filters">
+        <button class="filter-pill ${currentFilter==='all'?'active':''}" data-f="all">All (${DATA.portfolio.total_accounts})</button>
+        <button class="filter-pill ${currentFilter==='critical'?'active':''}" data-f="critical">Critical (${DATA.portfolio.counts.critical||0})</button>
+        <button class="filter-pill ${currentFilter==='watch'?'active':''}" data-f="watch">Watch (${DATA.portfolio.counts.watch||0})</button>
+        <button class="filter-pill ${currentFilter==='healthy'?'active':''}" data-f="healthy">Healthy (${DATA.portfolio.counts.healthy||0})</button>
+      </div>
+      ${table(currentFilter)}
+    `;
+    el.querySelectorAll(".filter-pill").forEach(btn => btn.onclick = () => { currentFilter = btn.dataset.f; render(); });
+  }
+  render();
+}
+
+function renderPriority() {
+  const el = document.getElementById("tab-priority");
+  const q = DATA.priority_queue;
+  el.innerHTML = `
+    <h2 class="section-title">Today's Priority Queue (deterministic ranking + AI-authored "why today" narrative)</h2>
+    <p class="muted">Ranking is free deterministic scoring over risk tier, renewal proximity, contract value, ticket volume, and expansion signal (src/stage2_prioritization.py). Tokens are only spent narrating the top accounts a CSM will actually act on today.</p>
+    ${(q.narratives||[]).map((n, i) => {
+      const acct = (q.ranked_queue||[]).find(r => r.account_id === n.account_id) || {};
+      return `
+        <details ${i < 2 ? "open" : ""}>
+          <summary>#${i+1} · ${esc(acct.account_name || n.account_id)} <span class="meta">${riskBadge(acct.risk_tier||"")} priority score ${acct.priority_score ?? "?"} · owner ${esc(n.owner)}</span></summary>
+          <div class="details-body">
+            <div class="field"><div class="field-label">Why today</div>${esc(n.why_today)}</div>
+            <div class="field"><div class="field-label">Next action</div>${esc(n.next_action)}</div>
+          </div>
+        </details>`;
+    }).join("")}
+    <h2 class="section-title">Full Ranked Queue (all reviewed accounts)</h2>
+    <table>
+      <thead><tr><th>#</th><th>Account</th><th>Risk</th><th>Priority score</th><th>Days to renewal</th><th>Expansion</th></tr></thead>
+      <tbody>
+        ${(q.ranked_queue||[]).map((r,i) => `
+          <tr><td>${i+1}</td><td>${esc(r.account_name)}</td><td>${riskBadge(r.risk_tier)}</td>
+            <td>${r.priority_score}</td><td>${r.days_to_renewal}</td>
+            <td>${r.expansion_flag ? '<span class="flag-yes">Yes</span>' : '-'}</td></tr>`).join("")}
+      </tbody>
+    </table>
+  `;
+}
+
+function renderIssues() {
+  const el = document.getElementById("tab-issues");
+  el.innerHTML = `
+    <h2 class="section-title">Inbound Issue Routing (24/7 intake -&gt; route -&gt; resolve/escalate)</h2>
+    <p class="muted">Every ticket is triaged by Haiku, then passed through a deterministic guardrail (eval_checks.py) that can only <em>upgrade</em> the route, never soften it. Escalated tickets get a Sonnet-drafted escalation packet.</p>
+    ${DATA.tickets.map(t => `
+      <details>
+        <summary>${esc(t.ticket_id)} · ${esc(t.account_name)} <span class="meta">${routeBadge(t.final_route)}
+          ${t.guardrail_overridden ? '<span class="badge badge-watch">guardrail override</span>' : ''}
+          severity ${esc(t.severity)} · ${esc(t.customer_sentiment)}</span></summary>
+        <div class="details-body">
+          <div class="field"><div class="field-label">Issue</div>${esc(t.issue_summary)}</div>
+          <div class="field"><div class="field-label">LLM-proposed route vs. final</div>
+            ${routeBadge(t.llm_route)} &rarr; ${routeBadge(t.final_route)}
+            ${t.guardrail_overridden ? `<br><span class="muted">Override reason: ${esc(t.guardrail_reason)}</span>` : ""}</div>
+          ${t.draft_reply ? `<div class="field"><div class="field-label">Draft customer reply</div>${esc(t.draft_reply)}</div>` : ""}
+          ${t.escalation_packet ? `
+            <div class="field"><div class="field-label">Escalation packet</div>
+              <strong>Root cause:</strong> ${esc(t.escalation_packet.root_cause_hypothesis)}<br>
+              <strong>Urgency:</strong> ${esc(t.escalation_packet.urgency_justification)}<br>
+              <strong>Recommended path:</strong> ${esc(t.escalation_packet.recommended_resolution_path)}<br>
+              <strong>Owner:</strong> ${esc(t.escalation_packet.suggested_owner)}<br>
+              <strong>Holding message:</strong> ${esc(t.escalation_packet.customer_holding_message)}</div>` : ""}
+        </div>
+      </details>`).join("")}
+
+    <h2 class="section-title">24/7 Off-Hours Health Alerts (no human ticket filed)</h2>
+    <p class="muted">Continuous usage monitoring flags accounts with a sharp active-user drop, any hour, and routes them through the same triage + guardrail pipeline as frontline tickets.</p>
+    ${DATA.offhours_events.map(e => `
+      <details>
+        <summary>${esc(e.account_name)} · ${e.drop_pct}% drop <span class="meta">${routeBadge(e.final_route)} detected ${esc(e.detected_at)}</span></summary>
+        <div class="details-body">
+          <div class="field"><div class="field-label">Guardrail reasoning</div>${esc(e.guardrail_reason)}</div>
+          ${e.escalation_packet ? `<div class="field"><div class="field-label">Escalation packet</div>
+            <strong>Root cause:</strong> ${esc(e.escalation_packet.root_cause_hypothesis)}<br>
+            <strong>Path:</strong> ${esc(e.escalation_packet.recommended_resolution_path)}</div>` : ""}
+        </div>
+      </details>`).join("")}
+  `;
+}
+
+function renderCheckins() {
+  const el = document.getElementById("tab-checkins");
+  el.innerHTML = `
+    <h2 class="section-title">Customer Check-In Support (prep &rarr; intake &rarr; guidance &rarr; follow-up &rarr; continuity)</h2>
+    <p class="muted">Continuity is enforced by a deterministic check (not just the model's self-report): the synthesis is rejected and retried if it does not reference the prior call's open follow-up item.</p>
+    ${DATA.checkins.map(c => `
+      <details>
+        <summary>${esc(c.checkin_id)} · ${esc(c.account_name)} — ${esc(c.checkin_type)}
+          <span class="meta">${badge(c.priority, c.priority === "High" ? "critical" : c.priority === "Medium" ? "watch" : "healthy")}
+          ${c.continuity_check ? (c.continuity_check.ok ? '<span class="badge badge-pass">continuity OK</span>' : '<span class="badge badge-fail">continuity FAILED</span>') : ""}</span></summary>
+        <div class="details-body">
+          <div class="field"><div class="field-label">Topics to cover</div>${esc(c.topics_to_cover)}</div>
+          <div class="field"><div class="field-label">Prep brief: prior context</div>${esc(c.prep.prior_context_summary)}</div>
+          <div class="field"><div class="field-label">Prep brief: risks to address</div>
+            <ul class="tight">${(c.prep.risks_to_address||[]).map(r=>`<li>${esc(r)}</li>`).join("")}</ul></div>
+          <div class="field"><div class="field-label">CSM intake note (post-call)</div>${esc(c.intake_note)}</div>
+          <div class="field"><div class="field-label">Status review</div>${esc(c.followup.status_review)}</div>
+          <div class="field"><div class="field-label">Guidance given</div>${esc(c.followup.guidance_given)}</div>
+          <div class="field"><div class="field-label">Follow-up items</div>
+            <ul class="tight">${(c.followup.follow_up_items||[]).map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>
+          <div class="field"><div class="field-label">Continuity check</div>${esc(c.continuity_check ? c.continuity_check.reason : "n/a")}</div>
+        </div>
+      </details>`).join("")}
+  `;
+}
+
+function renderQuality() {
+  const el = document.getElementById("tab-quality");
+  el.innerHTML = `
+    <h2 class="section-title">Output Quality Review (rubric-based, against quality_standards.csv)</h2>
+    <p class="muted">A failing score on Risk Accuracy (QS003) or Escalation Judgment (QS005) forces at least a correction pass, regardless of the model's own overall verdict.</p>
+    ${DATA.quality_reviews.map(r => `
+      <details>
+        <summary>${esc(r.output_id)} · ${esc(r.account_name)} — ${esc(r.output_type)}
+          <span class="meta">${routeBadge((r.review||{}).route)} ${r.guardrail_overridden ? '<span class="badge badge-watch">guardrail override</span>' : ''}</span></summary>
+        <div class="details-body">
+          <div class="field"><div class="field-label">Original draft</div>${esc(r.draft_text)}</div>
+          <div class="field"><div class="field-label">Standard scores</div>
+            ${Object.entries((r.review||{}).standard_scores || {}).map(([sid, s]) => `
+              <div style="margin-bottom:6px;">${badge(s.result, s.result)} <strong>${esc(sid)}</strong> — ${esc(s.reason)}</div>
+            `).join("")}
+          </div>
+          ${r.correction ? `
+            <div class="field"><div class="field-label">Corrected draft</div>${esc(r.correction.corrected_draft)}</div>
+            <div class="field"><div class="field-label">Changes made</div>
+              <ul class="tight">${(r.correction.changes_made||[]).map(ch=>`<li>${esc(ch)}</li>`).join("")}</ul></div>` : ""}
+        </div>
+      </details>`).join("")}
+  `;
+}
+
+function renderInterventions() {
+  const el = document.getElementById("tab-interventions");
+  const iv = DATA.interventions;
+  el.innerHTML = `
+    <h2 class="section-title">Targeted Intervention Planning (biweekly, portfolio-pattern-triggered)</h2>
+    ${iv.design ? `
+      <div class="card">
+        <h3 style="margin-top:0;">Design: ${esc(iv.design.intervention_id)}</h3>
+        <div class="field"><div class="field-label">Target pattern</div>${esc(iv.design.target_pattern)}</div>
+        <div class="field"><div class="field-label">Accounts affected</div>${(iv.design.accounts_affected||[]).join(", ")}</div>
+        <div class="field"><div class="field-label">Root cause hypothesis</div>${esc(iv.design.root_cause_hypothesis)}</div>
+        <div class="field"><div class="field-label">Action plan</div>
+          <ul class="tight">${(iv.design.action_plan||[]).map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div>
+        <div class="field"><div class="field-label">Success metric</div>${esc(iv.design.success_metric)}</div>
+        <div class="field"><div class="field-label">Owner / measurement date</div>${esc(iv.design.owner)} · ${esc(iv.design.measurement_date)}</div>
+      </div>` : "<p class='muted'>No intervention designed in this sample run.</p>"}
+
+    ${iv.measurement ? `
+      <div class="card" style="margin-top:16px;">
+        <h3 style="margin-top:0;">Measurement outcome: ${verdictBadge(iv.measurement.verdict)}</h3>
+        <div class="field"><div class="field-label">Evidence</div>${esc(iv.measurement.evidence)}</div>
+        <div class="field"><div class="field-label">Recommendation</div>${esc(iv.measurement.recommendation)}</div>
+        <div class="field"><div class="field-label">Next action</div>${esc(iv.measurement.next_action)}</div>
+      </div>` : ""}
+  `;
+}
+
+function renderPremium() {
+  const el = document.getElementById("tab-premium");
+  el.innerHTML = `
+    <h2 class="section-title">Premium Capability: Weekly Full-History Strategic Account Deep-Dive</h2>
+    <p class="muted">Ingests each account's full ~2-year usage/ticket/call-note history (not just this week's slice) to produce a QBR-ready strategic brief. This is the single component that moves annual spend from ~$242 to a level that meaningfully uses the $50,000 budget — see the Economics tab.</p>
+    ${DATA.deep_dives.map(d => `
+      <details>
+        <summary>${esc(d.account_name)} <span class="meta">confidence ${d.review.confidence}</span></summary>
+        <div class="details-body">
+          <div class="field"><div class="field-label">2-year trajectory</div>${esc(d.review.two_year_trajectory_summary)}</div>
+          <div class="field"><div class="field-label">Recurring themes</div>
+            <ul class="tight">${(d.review.recurring_themes||[]).map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>
+          <div class="field"><div class="field-label">Expansion readiness</div>
+            ${d.review.expansion_readiness.score}/100 — ${esc(d.review.expansion_readiness.rationale)}</div>
+          <div class="field"><div class="field-label">Renewal strategy</div>${esc(d.review.renewal_strategy)}</div>
+          <div class="field"><div class="field-label">Relationship health</div>${esc(d.review.relationship_health)}</div>
+          <div class="field"><div class="field-label">90-day playbook</div>
+            <ul class="tight">${(d.review.recommended_90_day_playbook||[]).map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>
+        </div>
+      </details>`).join("")}
+  `;
+}
+
+function renderEconomics() {
+  const el = document.getElementById("tab-economics");
+  const te = DATA.token_economics;
+  const maxAnnual = Math.max(...te.components.map(c => c.annual_cost));
+  el.innerHTML = `
+    <h2 class="section-title">Budget Summary</h2>
+    <div class="grid grid-4">
+      <div class="card stat-card"><div class="label">Annual token budget</div><div class="value">${fmtMoney(te.budget,0)}</div></div>
+      <div class="card stat-card"><div class="label">Lean tier (stages 1-8)</div><div class="value">${fmtMoney(te.lean_total)}</div><div class="sub">${fmtPct(te.lean_total/te.budget)} of budget</div></div>
+      <div class="card stat-card"><div class="label">Premium tier (deep-dive)</div><div class="value">${fmtMoney(te.premium_total)}</div><div class="sub">${fmtPct(te.premium_total/te.budget)} of budget</div></div>
+      <div class="card stat-card"><div class="label">Recommended total</div><div class="value" style="color:var(--blue)">${fmtMoney(te.recommended_total)}</div><div class="sub">${fmtPct(te.utilization)} of budget · ${fmtMoney(te.remaining_budget)} remaining</div></div>
+    </div>
+
+    <div class="card" style="margin-top:16px;">
+      <strong>Breakeven scale:</strong> at this richness, the Recommended design consumes the full $50,000/year budget at
+      approximately <strong>${te.breakeven_accounts.toLocaleString()} accounts</strong> — about
+      <strong>${te.headroom_multiple}x</strong> today's 750-account portfolio.
+    </div>
+
+    <h2 class="section-title">Cost by Component (measured tokens &times; pricing, annualized)</h2>
+    <div class="card">
+      ${te.components.slice().sort((a,b)=>b.annual_cost-a.annual_cost).map(c => `
+        <div class="bar-row">
+          <div class="bar-label">${c.tier === "Premium" ? "&#11088; " : ""}${esc(c.component)} <span class="muted">(${esc(c.model)})</span></div>
+          <div class="bar-track"><div class="bar-fill ${c.tier==='Premium'?'warn':''}" style="width:${(c.annual_cost/maxAnnual*100)}%"></div></div>
+          <div class="bar-val">${fmtMoney(c.annual_cost,0)}</div>
+        </div>`).join("")}
+    </div>
+
+    <h2 class="section-title">Component Detail</h2>
+    <table>
+      <thead><tr><th>Tier</th><th>Component</th><th>Area</th><th>Model</th><th>Runs</th><th>Cadence</th>
+        <th>Avg in/out tok</th><th>Adj cost/run</th><th>Annual cost</th><th>Measured cost/run</th></tr></thead>
+      <tbody>
+        ${te.components.map(c => `
+          <tr>
+            <td>${c.tier === "Premium" ? badge("Premium","watch") : badge("Lean","healthy")}</td>
+            <td>${esc(c.component)}</td>
+            <td>${esc(c.area)}</td>
+            <td>${esc(c.model)}</td>
+            <td>${c.runs_per_cadence}</td>
+            <td>${esc(c.cadence)}</td>
+            <td>${c.avg_input_tokens.toLocaleString()} / ${c.avg_output_tokens.toLocaleString()}</td>
+            <td>${fmtMoney(c.adjusted_cost_per_run,4)}</td>
+            <td>${fmtMoney(c.annual_cost,2)}</td>
+            <td>${c.measured_avg_cost_per_run !== null ? fmtMoney(c.measured_avg_cost_per_run,4) + ` (n=${c.measured_sample_size})` : "n/a"}</td>
+          </tr>`).join("")}
+      </tbody>
+    </table>
+
+    <h2 class="section-title">Scenario Analysis</h2>
+    <table>
+      <thead><tr><th>Scenario</th><th>Estimated annual cost</th><th>Budget utilization</th><th>Recommended?</th></tr></thead>
+      <tbody>
+        ${te.scenarios.map(s => `
+          <tr>
+            <td>${esc(s.name)}</td>
+            <td>${fmtMoney(s.cost,0)}</td>
+            <td>${fmtPct(s.utilization)}</td>
+            <td>${s.recommended.startsWith("Yes") ? '<span class="flag-yes">' + esc(s.recommended) + '</span>' :
+                  s.recommended.startsWith("No") ? '<span class="flag-no">' + esc(s.recommended) + '</span>' :
+                  esc(s.recommended)}</td>
+          </tr>`).join("")}
+      </tbody>
+    </table>
+    <p class="muted">Full formulas, cadence-by-cadence math, and Candidate Assumptions are in token_math/Token_Math_Workbook.xlsx.</p>
+  `;
+}
+
+document.getElementById("tabs").addEventListener("click", (e) => {
+  if (e.target.tagName !== "BUTTON") return;
+  document.querySelectorAll("nav button").forEach(b => b.classList.remove("active"));
+  document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+  e.target.classList.add("active");
+  document.getElementById("tab-" + e.target.dataset.tab).classList.add("active");
+});
+
+load();
+</script>
+</body>
+</html>

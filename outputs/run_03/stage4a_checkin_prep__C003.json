@@ -1,0 +1,17 @@
+{
+  "checkin_id": "C003",
+  "prior_context_summary": "Last call (2026-04-16): Mobile adoption check. Open follow-up: Send mobile onboarding plan",
+  "key_talking_points": [
+    "Mobile onboarding issue, renewal timeline",
+    "1 open ticket(s): Admin reports mobile users cannot complete onboarding steps"
+  ],
+  "risks_to_address": [
+    "Health score 52 (was 71) -- renewal 2026-05-20",
+    "Unresolved from last call (2026-04-16): Mobile onboarding friction"
+  ],
+  "recommended_agenda": [
+    "Mobile onboarding issue, renewal timeline",
+    "Confirm status of: Send mobile onboarding plan",
+    "Agree next step + owner + date"
+  ]
+}

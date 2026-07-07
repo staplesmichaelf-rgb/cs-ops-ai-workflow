@@ -1,0 +1,16 @@
+{
+  "checkin_id": "C004",
+  "prior_context_summary": "Last call (2026-04-25): Expansion discussion. Open follow-up: Share rollout plan",
+  "key_talking_points": [
+    "New department rollout, best-practice setup",
+    "1 open ticket(s): Analytics team asks for best-practice setup for new department"
+  ],
+  "risks_to_address": [
+    "Unresolved from last call (2026-04-25): Need best-practice configuration"
+  ],
+  "recommended_agenda": [
+    "New department rollout, best-practice setup",
+    "Confirm status of: Share rollout plan",
+    "Agree next step + owner + date"
+  ]
+}

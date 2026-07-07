@@ -1,0 +1,21 @@
+{
+  "ticket_id": "T007",
+  "llm_route": "escalation",
+  "final_route": "escalation",
+  "guardrail_overridden": false,
+  "guardrail_reason": "High severity + negative/concerned sentiment; High-value account ($175,000) with High severity ticket",
+  "triage": {
+    "ticket_id": "T007",
+    "route": "escalation",
+    "rationale": "severity=High, sentiment=concerned, issue='Executive sponsor requests renewal usage summary by Friday'",
+    "draft_reply": ""
+  },
+  "escalation_packet": {
+    "ticket_id": "T007",
+    "root_cause_hypothesis": "Likely continuation of prior issue: Renewal in less than 45 days",
+    "urgency_justification": "High severity, concerned sentiment, account contract value $175000; prior open follow-up: Prepare renewal value snapshot",
+    "recommended_resolution_path": "Engage CSM + Manager within 24 hours; confirm root cause and commit to a dated fix.",
+    "suggested_owner": "Manager",
+    "customer_holding_message": "We understand the urgency on 'Executive sponsor requests renewal usage summary by Friday' and have escalated internally; you'll have a concrete update within 24 hours."
+  }
+}

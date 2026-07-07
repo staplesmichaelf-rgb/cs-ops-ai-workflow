@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T011",
+  "llm_route": "immediate_resolution",
+  "final_route": "immediate_resolution",
+  "guardrail_overridden": false,
+  "guardrail_reason": "No guardrail triggered",
+  "triage": {
+    "ticket_id": "T011",
+    "route": "immediate_resolution",
+    "rationale": "severity=Low, sentiment=positive, issue='Customer asks about premium automation feature limits'",
+    "draft_reply": "Hi team, thanks for flagging this -- customer asks about premium automation feature limits. Expansion signal We'll follow up with next steps within 2 business days."
+  },
+  "escalation_packet": null
+}

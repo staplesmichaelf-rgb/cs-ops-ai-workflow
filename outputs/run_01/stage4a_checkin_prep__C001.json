@@ -1,0 +1,17 @@
+{
+  "checkin_id": "C001",
+  "prior_context_summary": "Last call (2026-04-17): Implementation progress review. Open follow-up: CSM to coordinate technical escalation",
+  "key_talking_points": [
+    "SSO status, rollout unblock plan, executive confidence",
+    "1 open ticket(s): Executive sponsor says implementation is blocked by SSO failures"
+  ],
+  "risks_to_address": [
+    "Health score 48 (was 66) -- renewal 2026-06-12",
+    "Unresolved from last call (2026-04-17): SSO blockers delaying launch"
+  ],
+  "recommended_agenda": [
+    "SSO status, rollout unblock plan, executive confidence",
+    "Confirm status of: CSM to coordinate technical escalation",
+    "Agree next step + owner + date"
+  ]
+}

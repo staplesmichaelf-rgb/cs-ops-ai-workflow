@@ -1,0 +1,24 @@
+{
+  "patterns": [
+    {
+      "pattern": "Reporting/dashboard adoption complaints clustering across Mid-Market accounts",
+      "accounts_affected": [
+        "A014",
+        "A010",
+        "A001"
+      ],
+      "evidence": "3 accounts opened tickets referencing dashboard/reporting/export issues in the last 30 days, matching declining usage trend on the same accounts.",
+      "suggested_next_step": "Escalate to Product for a reporting-module root-cause review; queue a segment-level intervention (see Stage 6)."
+    },
+    {
+      "pattern": "Integration/sync reliability complaints concentrated in Enterprise accounts",
+      "accounts_affected": [
+        "A002",
+        "A015"
+      ],
+      "evidence": "2 Enterprise-segment accounts reported integration or sync failures; overlaps with declining/flat usage trend and elevated ticket counts.",
+      "suggested_next_step": "Escalate to Engineering with account list; consider proactive status communication to affected Enterprise accounts before it affects renewals."
+    }
+  ],
+  "portfolio_summary": "4 of 18 reviewed accounts are in critical risk tier today. 2 portfolio-level pattern(s) detected requiring coordinated action beyond individual CSM outreach. Recommend prioritizing the reporting/export and integration-reliability clusters for the next intervention cycle."
+}

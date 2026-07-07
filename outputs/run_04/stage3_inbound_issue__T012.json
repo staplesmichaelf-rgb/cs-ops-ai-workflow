@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T012",
+  "llm_route": "immediate_resolution",
+  "final_route": "immediate_resolution",
+  "guardrail_overridden": false,
+  "guardrail_reason": "No guardrail triggered",
+  "triage": {
+    "ticket_id": "T012",
+    "route": "immediate_resolution",
+    "rationale": "severity=Low, sentiment=positive, issue='Analytics team asks for best-practice setup for new department'",
+    "draft_reply": "Hi team, thanks for flagging this -- analytics team asks for best-practice setup for new department. Expansion opportunity We'll follow up with next steps within 2 business days."
+  },
+  "escalation_packet": null
+}

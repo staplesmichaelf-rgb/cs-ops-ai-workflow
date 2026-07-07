@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T008",
+  "llm_route": "scheduled_follow_up",
+  "final_route": "scheduled_follow_up",
+  "guardrail_overridden": false,
+  "guardrail_reason": "No guardrail triggered",
+  "triage": {
+    "ticket_id": "T008",
+    "route": "scheduled_follow_up",
+    "rationale": "severity=Medium, sentiment=neutral, issue='New admin asks for onboarding materials after former champion left'",
+    "draft_reply": ""
+  },
+  "escalation_packet": null
+}

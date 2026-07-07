@@ -1,0 +1,7 @@
+{
+  "intervention_id": "IV-A014-A010",
+  "verdict": "worked",
+  "evidence": "3/3 affected accounts showed both a usage rebound and a drop in open tickets. Metrics: {'A014': {'pre_active_users': 87, 'post_active_users': 93, 'pre_open_tickets': 1, 'post_open_tickets': 0}, 'A010': {'pre_active_users': 87, 'post_active_users': 95, 'pre_open_tickets': 1, 'post_open_tickets': 0}, 'A001': {'pre_active_users': 82, 'post_active_users': 94, 'pre_open_tickets': 1, 'post_open_tickets': 0}}",
+  "recommendation": "Scale the same playbook to any new accounts matching this pattern next cycle.",
+  "next_action": "Log outcome against the segment playbook library; feed into next biweekly pattern scan."
+}

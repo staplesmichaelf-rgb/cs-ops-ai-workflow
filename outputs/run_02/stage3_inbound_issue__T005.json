@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T005",
+  "llm_route": "immediate_resolution",
+  "final_route": "scheduled_follow_up",
+  "guardrail_overridden": true,
+  "guardrail_reason": "Risk keyword match: 'outage'",
+  "triage": {
+    "ticket_id": "T005",
+    "route": "immediate_resolution",
+    "rationale": "severity=Low, sentiment=neutral, issue='Customer opened several how-to questions about advanced permissions'",
+    "draft_reply": "Hi team, thanks for flagging this -- customer opened several how-to questions about advanced permissions. No outage; mostly enablement issue We'll follow up with next steps within 2 business days."
+  },
+  "escalation_packet": null
+}

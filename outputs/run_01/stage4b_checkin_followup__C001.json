@@ -1,0 +1,21 @@
+{
+  "intake_note": "Call covered: SSO status, rollout unblock plan, executive confidence. Customer confirmed current status matches account notes ('High-value account with severe implementation blockers'). No new blockers raised beyond what's on file; customer wants a written follow-up summarizing next steps and a firm date.",
+  "followup": {
+    "checkin_id": "C001",
+    "status_review": "Reviewed Implementation recovery topics; customer confirmed status aligns with account record. Prior open item ('CSM to coordinate technical escalation') discussed.",
+    "guidance_given": "Recommended concrete next step tied to SSO status, rollout unblock plan, executive confidence; set expectation for written follow-up within 3 business days.",
+    "follow_up_items": [
+      "Send written recap covering: SSO status, rollout unblock plan, executive confidence",
+      "Confirm resolution of prior item: CSM to coordinate technical escalation"
+    ],
+    "carried_forward_from_prior": [
+      "CSM to coordinate technical escalation"
+    ],
+    "next_step_owner": "Morgan Lee",
+    "next_step_due": "3 business days"
+  },
+  "continuity_check": {
+    "ok": true,
+    "reason": "keyword_overlap=['coordinate', 'technical', 'escalation']"
+  }
+}

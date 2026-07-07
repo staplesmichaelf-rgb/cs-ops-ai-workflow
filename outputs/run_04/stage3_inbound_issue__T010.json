@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T010",
+  "llm_route": "scheduled_follow_up",
+  "final_route": "scheduled_follow_up",
+  "guardrail_overridden": false,
+  "guardrail_reason": "No guardrail triggered",
+  "triage": {
+    "ticket_id": "T010",
+    "route": "scheduled_follow_up",
+    "rationale": "severity=Medium, sentiment=frustrated, issue='Customer asks why dashboard exports are missing recent data'",
+    "draft_reply": ""
+  },
+  "escalation_packet": null
+}

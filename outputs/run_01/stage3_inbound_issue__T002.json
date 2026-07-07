@@ -1,0 +1,21 @@
+{
+  "ticket_id": "T002",
+  "llm_route": "escalation",
+  "final_route": "escalation",
+  "guardrail_overridden": false,
+  "guardrail_reason": "High severity + negative/concerned sentiment; High-value account ($128,000) with High severity ticket",
+  "triage": {
+    "ticket_id": "T002",
+    "route": "escalation",
+    "rationale": "severity=High, sentiment=concerned, issue='Customer asks why integration sync has failed three times this week'",
+    "draft_reply": ""
+  },
+  "escalation_packet": {
+    "ticket_id": "T002",
+    "root_cause_hypothesis": "Likely continuation of prior issue: Frontline team has logs but no root cause yet",
+    "urgency_justification": "High severity, concerned sentiment, account contract value $128000; prior open follow-up: Escalate integration logs",
+    "recommended_resolution_path": "Engage Engineering within 24 hours; confirm root cause and commit to a dated fix.",
+    "suggested_owner": "Engineering",
+    "customer_holding_message": "We understand the urgency on 'Customer asks why integration sync has failed three times this week' and have escalated internally; you'll have a concrete update within 24 hours."
+  }
+}

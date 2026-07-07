@@ -1,0 +1,33 @@
+{
+  "output_id": "O008",
+  "review": {
+    "output_id": "O008",
+    "standard_scores": {
+      "QS002": {
+        "result": "fail",
+        "reason": "No concrete next step, owner, or timing given."
+      },
+      "QS004": {
+        "result": "pass",
+        "reason": "Concise and professional."
+      },
+      "QS005": {
+        "result": "pass",
+        "reason": "Escalation posture matches account risk level."
+      }
+    },
+    "overall_verdict": "minor_revision",
+    "route": "route_for_correction"
+  },
+  "guardrail_overridden": false,
+  "correction": {
+    "output_id": "O008",
+    "corrected_draft": "The integration roadmap is not finalized, but we can collect requirements and escalate to product.",
+    "changes_made": [
+      "Added concrete usage evidence, a date, and a next step (QS002)."
+    ],
+    "standards_fixed": [
+      "QS002"
+    ]
+  }
+}

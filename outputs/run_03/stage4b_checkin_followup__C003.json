@@ -1,0 +1,21 @@
+{
+  "intake_note": "Call covered: Mobile onboarding issue, renewal timeline. Customer confirmed current status matches account notes ('Renewal imminent; adoption issue in mobile app'). No new blockers raised beyond what's on file; customer wants a written follow-up summarizing next steps and a firm date.",
+  "followup": {
+    "checkin_id": "C003",
+    "status_review": "Reviewed Mobile adoption plan topics; customer confirmed status aligns with account record. Prior open item ('Send mobile onboarding plan') discussed.",
+    "guidance_given": "Recommended concrete next step tied to Mobile onboarding issue, renewal timeline; set expectation for written follow-up within 3 business days.",
+    "follow_up_items": [
+      "Send written recap covering: Mobile onboarding issue, renewal timeline",
+      "Confirm resolution of prior item: Send mobile onboarding plan"
+    ],
+    "carried_forward_from_prior": [
+      "Send mobile onboarding plan"
+    ],
+    "next_step_owner": "Morgan Lee",
+    "next_step_due": "3 business days"
+  },
+  "continuity_check": {
+    "ok": true,
+    "reason": "keyword_overlap=['mobile', 'onboarding']"
+  }
+}

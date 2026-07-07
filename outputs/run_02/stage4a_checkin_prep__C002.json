@@ -1,0 +1,16 @@
+{
+  "checkin_id": "C002",
+  "prior_context_summary": "Last call (2026-04-23): Renewal check-in. Open follow-up: Prepare renewal value snapshot",
+  "key_talking_points": [
+    "ROI summary, adoption proof, renewal risk",
+    "1 open ticket(s): Executive sponsor requests renewal usage summary by Friday"
+  ],
+  "risks_to_address": [
+    "Unresolved from last call (2026-04-23): Sponsor wants concise ROI summary"
+  ],
+  "recommended_agenda": [
+    "ROI summary, adoption proof, renewal risk",
+    "Confirm status of: Prepare renewal value snapshot",
+    "Agree next step + owner + date"
+  ]
+}

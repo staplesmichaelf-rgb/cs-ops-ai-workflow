@@ -1,0 +1,234 @@
+{
+  "ranked_queue": [
+    {
+      "account_id": "A008",
+      "risk_tier": "critical",
+      "primary_driver": "Health score dropped 18 pts (66->48)",
+      "expansion_flag": false,
+      "recommended_action": "CSM Morgan Lee: schedule urgent check-in before 2026-06-12; address health score dropped 18 pts (66->48)",
+      "confidence": 0.9,
+      "account_name": "Harbor Insurance",
+      "priority_score": 178,
+      "days_to_renewal": 43
+    },
+    {
+      "account_id": "A014",
+      "risk_tier": "critical",
+      "primary_driver": "Health score dropped 19 pts (71->52)",
+      "expansion_flag": false,
+      "recommended_action": "CSM Morgan Lee: schedule urgent check-in before 2026-05-20; address health score dropped 19 pts (71->52)",
+      "confidence": 0.9,
+      "account_name": "Northstar Travel",
+      "priority_score": 164.6,
+      "days_to_renewal": 20
+    },
+    {
+      "account_id": "A005",
+      "risk_tier": "watch",
+      "primary_driver": "Usage trend declining: Lower weekly engagement and fewer power-user actions",
+      "expansion_flag": false,
+      "recommended_action": "CSM Morgan Lee: proactive outreach this week re: usage trend declining: lower weekly engagement and fewer power-user actions",
+      "confidence": 0.75,
+      "account_name": "Evergreen Finance",
+      "priority_score": 121.0,
+      "days_to_renewal": 28
+    },
+    {
+      "account_id": "A017",
+      "risk_tier": "critical",
+      "primary_driver": "Health score dropped 18 pts (64->46)",
+      "expansion_flag": false,
+      "recommended_action": "CSM Morgan Lee: schedule urgent check-in before 2026-07-22; address health score dropped 18 pts (64->46)",
+      "confidence": 0.9,
+      "account_name": "Quartz Media",
+      "priority_score": 115.2,
+      "days_to_renewal": 83
+    },
+    {
+      "account_id": "A004",
+      "risk_tier": "critical",
+      "primary_driver": "Health score dropped 19 pts (73->54)",
+      "expansion_flag": false,
+      "recommended_action": "CSM Riley Patel: schedule urgent check-in before 2026-08-20; address health score dropped 19 pts (73->54)",
+      "confidence": 0.9,
+      "account_name": "DeltaEd Services",
+      "priority_score": 113.6,
+      "days_to_renewal": 112
+    },
+    {
+      "account_id": "A012",
+      "risk_tier": "watch",
+      "primary_driver": "Stable health, no material risk signal",
+      "expansion_flag": false,
+      "recommended_action": "CSM Riley Patel: proactive outreach this week re: stable health, no material risk signal",
+      "confidence": 0.75,
+      "account_name": "Lumen Energy",
+      "priority_score": 94.0,
+      "days_to_renewal": 97
+    },
+    {
+      "account_id": "A016",
+      "risk_tier": "watch",
+      "primary_driver": "Stable health, no material risk signal",
+      "expansion_flag": false,
+      "recommended_action": "CSM Taylor Chen: proactive outreach this week re: stable health, no material risk signal",
+      "confidence": 0.75,
+      "account_name": "Pioneer Biotech",
+      "priority_score": 79.8,
+      "days_to_renewal": 49
+    },
+    {
+      "account_id": "A002",
+      "risk_tier": "watch",
+      "primary_driver": "Stable health, no material risk signal",
+      "expansion_flag": false,
+      "recommended_action": "CSM Taylor Chen: proactive outreach this week re: stable health, no material risk signal",
+      "confidence": 0.75,
+      "account_name": "BrightPath Logistics",
+      "priority_score": 79.6,
+      "days_to_renewal": 61
+    },
+    {
+      "account_id": "A010",
+      "risk_tier": "watch",
+      "primary_driver": "Usage trend declining: Lower weekly engagement and fewer power-user actions",
+      "expansion_flag": false,
+      "recommended_action": "CSM Taylor Chen: proactive outreach this week re: usage trend declining: lower weekly engagement and fewer power-user actions",
+      "confidence": 0.75,
+      "account_name": "Juniper Manufacturing",
+      "priority_score": 66.8,
+      "days_to_renewal": 63
+    },
+    {
+      "account_id": "A018",
+      "risk_tier": "healthy",
+      "primary_driver": "Strong health + high expansion signal",
+      "expansion_flag": true,
+      "recommended_action": "CSM Riley Patel: prep expansion conversation (high signal)",
+      "confidence": 0.9,
+      "account_name": "Redwood Cloud",
+      "priority_score": 59,
+      "days_to_renewal": 183
+    },
+    {
+      "account_id": "A003",
+      "risk_tier": "healthy",
+      "primary_driver": "Strong health + high expansion signal",
+      "expansion_flag": true,
+      "recommended_action": "CSM Morgan Lee: prep expansion conversation (high signal)",
+      "confidence": 0.9,
+      "account_name": "Cobalt Health",
+      "priority_score": 57,
+      "days_to_renewal": 215
+    },
+    {
+      "account_id": "A001",
+      "risk_tier": "watch",
+      "primary_driver": "Usage trend declining: Lower weekly engagement and fewer power-user actions",
+      "expansion_flag": false,
+      "recommended_action": "CSM Taylor Chen: proactive outreach this week re: usage trend declining: lower weekly engagement and fewer power-user actions",
+      "confidence": 0.75,
+      "account_name": "Acme Retail",
+      "priority_score": 56.4,
+      "days_to_renewal": 76
+    },
+    {
+      "account_id": "A015",
+      "risk_tier": "healthy",
+      "primary_driver": "Strong health + high expansion signal",
+      "expansion_flag": false,
+      "recommended_action": "No action needed; continue standard cadence",
+      "confidence": 0.9,
+      "account_name": "Orchid Telecom",
+      "priority_score": 48,
+      "days_to_renewal": 185
+    },
+    {
+      "account_id": "A009",
+      "risk_tier": "watch",
+      "primary_driver": "Stable health, no material risk signal",
+      "expansion_flag": false,
+      "recommended_action": "CSM Riley Patel: proactive outreach this week re: stable health, no material risk signal",
+      "confidence": 0.75,
+      "account_name": "Indigo Studios",
+      "priority_score": 46.4,
+      "days_to_renewal": 155
+    },
+    {
+      "account_id": "A006",
+      "risk_tier": "healthy",
+      "primary_driver": "Strong health + high expansion signal",
+      "expansion_flag": true,
+      "recommended_action": "CSM Riley Patel: prep expansion conversation (high signal)",
+      "confidence": 0.9,
+      "account_name": "Futura Robotics",
+      "priority_score": 32.0,
+      "days_to_renewal": 153
+    },
+    {
+      "account_id": "A011",
+      "risk_tier": "healthy",
+      "primary_driver": "Strong health + high expansion signal",
+      "expansion_flag": true,
+      "recommended_action": "CSM Morgan Lee: prep expansion conversation (high signal)",
+      "confidence": 0.9,
+      "account_name": "Keystone Legal",
+      "priority_score": 28.2,
+      "days_to_renewal": 229
+    },
+    {
+      "account_id": "A007",
+      "risk_tier": "healthy",
+      "primary_driver": "Stable health, no material risk signal",
+      "expansion_flag": false,
+      "recommended_action": "No action needed; continue standard cadence",
+      "confidence": 0.9,
+      "account_name": "GreenLeaf Foods",
+      "priority_score": 4.4,
+      "days_to_renewal": 199
+    },
+    {
+      "account_id": "A013",
+      "risk_tier": "healthy",
+      "primary_driver": "Stable health, no material risk signal",
+      "expansion_flag": false,
+      "recommended_action": "No action needed; continue standard cadence",
+      "confidence": 0.9,
+      "account_name": "Mosaic Labs",
+      "priority_score": 3.0,
+      "days_to_renewal": 133
+    }
+  ],
+  "narratives": [
+    {
+      "account_id": "A008",
+      "why_today": "Harbor Insurance ranks #1 today because health score dropped 18 pts (66->48). Renewal is in 43 days. 1 open ticket(s) unresolved.",
+      "next_action": "Schedule an urgent recovery call this week and loop in Morgan Lee's manager if no improvement in 5 business days.",
+      "owner": "Morgan Lee"
+    },
+    {
+      "account_id": "A014",
+      "why_today": "Northstar Travel ranks #2 today because health score dropped 19 pts (71->52). Renewal is in 20 days. 1 open ticket(s) unresolved.",
+      "next_action": "Schedule an urgent recovery call this week and loop in Morgan Lee's manager if no improvement in 5 business days.",
+      "owner": "Morgan Lee"
+    },
+    {
+      "account_id": "A005",
+      "why_today": "Evergreen Finance ranks #3 today because usage trend declining: lower weekly engagement and fewer power-user actions. Renewal is in 28 days. 1 open ticket(s) unresolved.",
+      "next_action": "Send proactive check-in email referencing the specific risk driver above.",
+      "owner": "Morgan Lee"
+    },
+    {
+      "account_id": "A017",
+      "why_today": "Quartz Media ranks #4 today because health score dropped 18 pts (64->46). 1 open ticket(s) unresolved.",
+      "next_action": "Schedule an urgent recovery call this week and loop in Morgan Lee's manager if no improvement in 5 business days.",
+      "owner": "Morgan Lee"
+    },
+    {
+      "account_id": "A004",
+      "why_today": "DeltaEd Services ranks #5 today because health score dropped 19 pts (73->54). 1 open ticket(s) unresolved.",
+      "next_action": "Schedule an urgent recovery call this week and loop in Riley Patel's manager if no improvement in 5 business days.",
+      "owner": "Riley Patel"
+    }
+  ]
+}

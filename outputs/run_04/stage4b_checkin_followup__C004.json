@@ -1,0 +1,21 @@
+{
+  "intake_note": "Call covered: New department rollout, best-practice setup. Customer confirmed current status matches account notes ('Expansion interest from analytics team'). No new blockers raised beyond what's on file; customer wants a written follow-up summarizing next steps and a firm date.",
+  "followup": {
+    "checkin_id": "C004",
+    "status_review": "Reviewed Analytics expansion planning topics; customer confirmed status aligns with account record. Prior open item ('Share rollout plan') discussed.",
+    "guidance_given": "Recommended concrete next step tied to New department rollout, best-practice setup; set expectation for written follow-up within 3 business days.",
+    "follow_up_items": [
+      "Send written recap covering: New department rollout, best-practice setup",
+      "Confirm resolution of prior item: Share rollout plan"
+    ],
+    "carried_forward_from_prior": [
+      "Share rollout plan"
+    ],
+    "next_step_owner": "Morgan Lee",
+    "next_step_due": "3 business days"
+  },
+  "continuity_check": {
+    "ok": true,
+    "reason": "keyword_overlap=['share', 'rollout']"
+  }
+}

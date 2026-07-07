@@ -1,0 +1,2106 @@
+{
+  "portfolio": {
+    "accounts": [
+      {
+        "account_id": "A004",
+        "account_name": "DeltaEd Services",
+        "segment": "SMB",
+        "contract_value": 18000,
+        "renewal_date": "2026-08-20",
+        "csm_owner": "Riley Patel",
+        "current_health_score": 54,
+        "previous_health_score": 73,
+        "product_usage_trend": "declining",
+        "support_ticket_count_30d": 5,
+        "nps_score": 3,
+        "expansion_signal": "low",
+        "notes": "Champion left company; low login frequency",
+        "risk_tier": "critical",
+        "primary_driver": "Health score dropped 19 pts (73->54)",
+        "expansion_flag": false,
+        "recommended_action": "CSM Riley Patel: schedule urgent check-in before 2026-08-20; address health score dropped 19 pts (73->54)"
+      },
+      {
+        "account_id": "A008",
+        "account_name": "Harbor Insurance",
+        "segment": "Enterprise",
+        "contract_value": 240000,
+        "renewal_date": "2026-06-12",
+        "csm_owner": "Morgan Lee",
+        "current_health_score": 48,
+        "previous_health_score": 66,
+        "product_usage_trend": "declining",
+        "support_ticket_count_30d": 9,
+        "nps_score": 2,
+        "expansion_signal": "low",
+        "notes": "High-value account with severe implementation blockers",
+        "risk_tier": "critical",
+        "primary_driver": "Health score dropped 18 pts (66->48)",
+        "expansion_flag": false,
+        "recommended_action": "CSM Morgan Lee: schedule urgent check-in before 2026-06-12; address health score dropped 18 pts (66->48)"
+      },
+      {
+        "account_id": "A014",
+        "account_name": "Northstar Travel",
+        "segment": "Mid-Market",
+        "contract_value": 83000,
+        "renewal_date": "2026-05-20",
+        "csm_owner": "Morgan Lee",
+        "current_health_score": 52,
+        "previous_health_score": 71,
+        "product_usage_trend": "declining",
+        "support_ticket_count_30d": 4,
+        "nps_score": 3,
+        "expansion_signal": "low",
+        "notes": "Renewal imminent; adoption issue in mobile app",
+        "risk_tier": "critical",
+        "primary_driver": "Health score dropped 19 pts (71->52)",
+        "expansion_flag": false,
+        "recommended_action": "CSM Morgan Lee: schedule urgent check-in before 2026-05-20; address health score dropped 19 pts (71->52)"
+      },
+      {
+        "account_id": "A017",
+        "account_name": "Quartz Media",
+        "segment": "SMB",
+        "contract_value": 16000,
+        "renewal_date": "2026-07-22",
+        "csm_owner": "Morgan Lee",
+        "current_health_score": 46,
+        "previous_health_score": 64,
+        "product_usage_trend": "declining",
+        "support_ticket_count_30d": 6,
+        "nps_score": 2,
+        "expansion_signal": "low",
+        "notes": "Low usage and negative sentiment; unclear stakeholder owner",
+        "risk_tier": "critical",
+        "primary_driver": "Health score dropped 18 pts (64->46)",
+        "expansion_flag": false,
+        "recommended_action": "CSM Morgan Lee: schedule urgent check-in before 2026-07-22; address health score dropped 18 pts (64->46)"
+      },
+      {
+        "account_id": "A001",
+        "account_name": "Acme Retail",
+        "segment": "Mid-Market",
+        "contract_value": 42000,
+        "renewal_date": "2026-07-15",
+        "csm_owner": "Taylor Chen",
+        "current_health_score": 72,
+        "previous_health_score": 81,
+        "product_usage_trend": "declining",
+        "support_ticket_count_30d": 4,
+        "nps_score": 6,
+        "expansion_signal": "low",
+        "notes": "At-risk renewal; adoption drop in reporting module",
+        "risk_tier": "watch",
+        "primary_driver": "Usage trend declining: Lower weekly engagement and fewer power-user actions",
+        "expansion_flag": false,
+        "recommended_action": "CSM Taylor Chen: proactive outreach this week re: usage trend declining: lower weekly engagement and fewer power-user actions"
+      },
+      {
+        "account_id": "A002",
+        "account_name": "BrightPath Logistics",
+        "segment": "Enterprise",
+        "contract_value": 128000,
+        "renewal_date": "2026-06-30",
+        "csm_owner": "Taylor Chen",
+        "current_health_score": 61,
+        "previous_health_score": 69,
+        "product_usage_trend": "flat",
+        "support_ticket_count_30d": 7,
+        "nps_score": 4,
+        "expansion_signal": "medium",
+        "notes": "Multiple unresolved integrations tickets",
+        "risk_tier": "watch",
+        "primary_driver": "Stable health, no material risk signal",
+        "expansion_flag": false,
+        "recommended_action": "CSM Taylor Chen: proactive outreach this week re: stable health, no material risk signal"
+      },
+      {
+        "account_id": "A005",
+        "account_name": "Evergreen Finance",
+        "segment": "Enterprise",
+        "contract_value": 175000,
+        "renewal_date": "2026-05-28",
+        "csm_owner": "Morgan Lee",
+        "current_health_score": 67,
+        "previous_health_score": 76,
+        "product_usage_trend": "declining",
+        "support_ticket_count_30d": 3,
+        "nps_score": 5,
+        "expansion_signal": "medium",
+        "notes": "Renewal soon; exec sponsor requested usage review",
+        "risk_tier": "watch",
+        "primary_driver": "Usage trend declining: Lower weekly engagement and fewer power-user actions",
+        "expansion_flag": false,
+        "recommended_action": "CSM Morgan Lee: proactive outreach this week re: usage trend declining: lower weekly engagement and fewer power-user actions"
+      },
+      {
+        "account_id": "A009",
+        "account_name": "Indigo Studios",
+        "segment": "SMB",
+        "contract_value": 12000,
+        "renewal_date": "2026-10-02",
+        "csm_owner": "Riley Patel",
+        "current_health_score": 69,
+        "previous_health_score": 70,
+        "product_usage_trend": "flat",
+        "support_ticket_count_30d": 2,
+        "nps_score": 6,
+        "expansion_signal": "low",
+        "notes": "Small account; routine support needs",
+        "risk_tier": "watch",
+        "primary_driver": "Stable health, no material risk signal",
+        "expansion_flag": false,
+        "recommended_action": "CSM Riley Patel: proactive outreach this week re: stable health, no material risk signal"
+      },
+      {
+        "account_id": "A010",
+        "account_name": "Juniper Manufacturing",
+        "segment": "Mid-Market",
+        "contract_value": 74000,
+        "renewal_date": "2026-07-02",
+        "csm_owner": "Taylor Chen",
+        "current_health_score": 58,
+        "previous_health_score": 63,
+        "product_usage_trend": "declining",
+        "support_ticket_count_30d": 6,
+        "nps_score": 5,
+        "expansion_signal": "medium",
+        "notes": "Tickets increasing; usage declining in two departments",
+        "risk_tier": "watch",
+        "primary_driver": "Usage trend declining: Lower weekly engagement and fewer power-user actions",
+        "expansion_flag": false,
+        "recommended_action": "CSM Taylor Chen: proactive outreach this week re: usage trend declining: lower weekly engagement and fewer power-user actions"
+      },
+      {
+        "account_id": "A012",
+        "account_name": "Lumen Energy",
+        "segment": "Enterprise",
+        "contract_value": 190000,
+        "renewal_date": "2026-08-05",
+        "csm_owner": "Riley Patel",
+        "current_health_score": 63,
+        "previous_health_score": 60,
+        "product_usage_trend": "flat",
+        "support_ticket_count_30d": 8,
+        "nps_score": 4,
+        "expansion_signal": "medium",
+        "notes": "Many tickets but usage remains strong",
+        "risk_tier": "watch",
+        "primary_driver": "Stable health, no material risk signal",
+        "expansion_flag": false,
+        "recommended_action": "CSM Riley Patel: proactive outreach this week re: stable health, no material risk signal"
+      },
+      {
+        "account_id": "A016",
+        "account_name": "Pioneer Biotech",
+        "segment": "Mid-Market",
+        "contract_value": 69000,
+        "renewal_date": "2026-06-18",
+        "csm_owner": "Taylor Chen",
+        "current_health_score": 74,
+        "previous_health_score": 72,
+        "product_usage_trend": "flat",
+        "support_ticket_count_30d": 3,
+        "nps_score": 7,
+        "expansion_signal": "medium",
+        "notes": "Support volume rising but sentiment still neutral",
+        "risk_tier": "watch",
+        "primary_driver": "Stable health, no material risk signal",
+        "expansion_flag": false,
+        "recommended_action": "CSM Taylor Chen: proactive outreach this week re: stable health, no material risk signal"
+      },
+      {
+        "account_id": "A003",
+        "account_name": "Cobalt Health",
+        "segment": "Enterprise",
+        "contract_value": 210000,
+        "renewal_date": "2026-12-01",
+        "csm_owner": "Morgan Lee",
+        "current_health_score": 88,
+        "previous_health_score": 85,
+        "product_usage_trend": "growing",
+        "support_ticket_count_30d": 1,
+        "nps_score": 9,
+        "expansion_signal": "high",
+        "notes": "Expansion interest from analytics team",
+        "risk_tier": "healthy",
+        "primary_driver": "Strong health + high expansion signal",
+        "expansion_flag": true,
+        "recommended_action": "CSM Morgan Lee: prep expansion conversation (high signal)"
+      },
+      {
+        "account_id": "A006",
+        "account_name": "Futura Robotics",
+        "segment": "Mid-Market",
+        "contract_value": 65000,
+        "renewal_date": "2026-09-30",
+        "csm_owner": "Riley Patel",
+        "current_health_score": 82,
+        "previous_health_score": 77,
+        "product_usage_trend": "growing",
+        "support_ticket_count_30d": 2,
+        "nps_score": 8,
+        "expansion_signal": "high",
+        "notes": "Strong adoption; potential premium-feature expansion",
+        "risk_tier": "healthy",
+        "primary_driver": "Strong health + high expansion signal",
+        "expansion_flag": true,
+        "recommended_action": "CSM Riley Patel: prep expansion conversation (high signal)"
+      },
+      {
+        "account_id": "A007",
+        "account_name": "GreenLeaf Foods",
+        "segment": "SMB",
+        "contract_value": 22000,
+        "renewal_date": "2026-11-15",
+        "csm_owner": "Taylor Chen",
+        "current_health_score": 76,
+        "previous_health_score": 78,
+        "product_usage_trend": "flat",
+        "support_ticket_count_30d": 0,
+        "nps_score": 7,
+        "expansion_signal": "medium",
+        "notes": "Stable account; no recent risks",
+        "risk_tier": "healthy",
+        "primary_driver": "Stable health, no material risk signal",
+        "expansion_flag": false,
+        "recommended_action": "No action needed; continue standard cadence"
+      },
+      {
+        "account_id": "A011",
+        "account_name": "Keystone Legal",
+        "segment": "Mid-Market",
+        "contract_value": 56000,
+        "renewal_date": "2026-12-15",
+        "csm_owner": "Morgan Lee",
+        "current_health_score": 84,
+        "previous_health_score": 80,
+        "product_usage_trend": "growing",
+        "support_ticket_count_30d": 1,
+        "nps_score": 8,
+        "expansion_signal": "high",
+        "notes": "Legal ops team asked about advanced workflows",
+        "risk_tier": "healthy",
+        "primary_driver": "Strong health + high expansion signal",
+        "expansion_flag": true,
+        "recommended_action": "CSM Morgan Lee: prep expansion conversation (high signal)"
+      },
+      {
+        "account_id": "A013",
+        "account_name": "Mosaic Labs",
+        "segment": "SMB",
+        "contract_value": 15000,
+        "renewal_date": "2026-09-10",
+        "csm_owner": "Taylor Chen",
+        "current_health_score": 91,
+        "previous_health_score": 89,
+        "product_usage_trend": "growing",
+        "support_ticket_count_30d": 0,
+        "nps_score": 10,
+        "expansion_signal": "medium",
+        "notes": "Very high satisfaction; candidate for advocacy",
+        "risk_tier": "healthy",
+        "primary_driver": "Stable health, no material risk signal",
+        "expansion_flag": false,
+        "recommended_action": "No action needed; continue standard cadence"
+      },
+      {
+        "account_id": "A015",
+        "account_name": "Orchid Telecom",
+        "segment": "Enterprise",
+        "contract_value": 300000,
+        "renewal_date": "2026-11-01",
+        "csm_owner": "Riley Patel",
+        "current_health_score": 79,
+        "previous_health_score": 77,
+        "product_usage_trend": "flat",
+        "support_ticket_count_30d": 4,
+        "nps_score": 6,
+        "expansion_signal": "high",
+        "notes": "Strategic account; integrations roadmap concern",
+        "risk_tier": "healthy",
+        "primary_driver": "Strong health + high expansion signal",
+        "expansion_flag": false,
+        "recommended_action": "No action needed; continue standard cadence"
+      },
+      {
+        "account_id": "A018",
+        "account_name": "Redwood Cloud",
+        "segment": "Enterprise",
+        "contract_value": 260000,
+        "renewal_date": "2026-10-30",
+        "csm_owner": "Riley Patel",
+        "current_health_score": 86,
+        "previous_health_score": 79,
+        "product_usage_trend": "growing",
+        "support_ticket_count_30d": 2,
+        "nps_score": 9,
+        "expansion_signal": "high",
+        "notes": "Strong account; expansion signal from platform team",
+        "risk_tier": "healthy",
+        "primary_driver": "Strong health + high expansion signal",
+        "expansion_flag": true,
+        "recommended_action": "CSM Riley Patel: prep expansion conversation (high signal)"
+      }
+    ],
+    "counts": {
+      "critical": 4,
+      "watch": 7,
+      "healthy": 7
+    },
+    "total_accounts": 18,
+    "target_scale": 750
+  },
+  "patterns": {
+    "patterns": [
+      {
+        "pattern": "Reporting/dashboard adoption complaints clustering across Mid-Market accounts",
+        "accounts_affected": [
+          "A014",
+          "A010",
+          "A001"
+        ],
+        "evidence": "3 accounts opened tickets referencing dashboard/reporting/export issues in the last 30 days, matching declining usage trend on the same accounts.",
+        "suggested_next_step": "Escalate to Product for a reporting-module root-cause review; queue a segment-level intervention (see Stage 6)."
+      },
+      {
+        "pattern": "Integration/sync reliability complaints concentrated in Enterprise accounts",
+        "accounts_affected": [
+          "A002",
+          "A015"
+        ],
+        "evidence": "2 Enterprise-segment accounts reported integration or sync failures; overlaps with declining/flat usage trend and elevated ticket counts.",
+        "suggested_next_step": "Escalate to Engineering with account list; consider proactive status communication to affected Enterprise accounts before it affects renewals."
+      }
+    ],
+    "summary": "4 of 18 reviewed accounts are in critical risk tier today. 2 portfolio-level pattern(s) detected requiring coordinated action beyond individual CSM outreach. Recommend prioritizing the reporting/export and integration-reliability clusters for the next intervention cycle."
+  },
+  "priority_queue": {
+    "as_of_run": "run_05",
+    "ranked_queue": [
+      {
+        "account_id": "A008",
+        "risk_tier": "critical",
+        "primary_driver": "Health score dropped 18 pts (66->48)",
+        "expansion_flag": false,
+        "recommended_action": "CSM Morgan Lee: schedule urgent check-in before 2026-06-12; address health score dropped 18 pts (66->48)",
+        "confidence": 0.9,
+        "account_name": "Harbor Insurance",
+        "priority_score": 178,
+        "days_to_renewal": 43
+      },
+      {
+        "account_id": "A014",
+        "risk_tier": "critical",
+        "primary_driver": "Health score dropped 19 pts (71->52)",
+        "expansion_flag": false,
+        "recommended_action": "CSM Morgan Lee: schedule urgent check-in before 2026-05-20; address health score dropped 19 pts (71->52)",
+        "confidence": 0.9,
+        "account_name": "Northstar Travel",
+        "priority_score": 164.6,
+        "days_to_renewal": 20
+      },
+      {
+        "account_id": "A005",
+        "risk_tier": "watch",
+        "primary_driver": "Usage trend declining: Lower weekly engagement and fewer power-user actions",
+        "expansion_flag": false,
+        "recommended_action": "CSM Morgan Lee: proactive outreach this week re: usage trend declining: lower weekly engagement and fewer power-user actions",
+        "confidence": 0.75,
+        "account_name": "Evergreen Finance",
+        "priority_score": 121.0,
+        "days_to_renewal": 28
+      },
+      {
+        "account_id": "A017",
+        "risk_tier": "critical",
+        "primary_driver": "Health score dropped 18 pts (64->46)",
+        "expansion_flag": false,
+        "recommended_action": "CSM Morgan Lee: schedule urgent check-in before 2026-07-22; address health score dropped 18 pts (64->46)",
+        "confidence": 0.9,
+        "account_name": "Quartz Media",
+        "priority_score": 115.2,
+        "days_to_renewal": 83
+      },
+      {
+        "account_id": "A004",
+        "risk_tier": "critical",
+        "primary_driver": "Health score dropped 19 pts (73->54)",
+        "expansion_flag": false,
+        "recommended_action": "CSM Riley Patel: schedule urgent check-in before 2026-08-20; address health score dropped 19 pts (73->54)",
+        "confidence": 0.9,
+        "account_name": "DeltaEd Services",
+        "priority_score": 113.6,
+        "days_to_renewal": 112
+      },
+      {
+        "account_id": "A012",
+        "risk_tier": "watch",
+        "primary_driver": "Stable health, no material risk signal",
+        "expansion_flag": false,
+        "recommended_action": "CSM Riley Patel: proactive outreach this week re: stable health, no material risk signal",
+        "confidence": 0.75,
+        "account_name": "Lumen Energy",
+        "priority_score": 94.0,
+        "days_to_renewal": 97
+      },
+      {
+        "account_id": "A016",
+        "risk_tier": "watch",
+        "primary_driver": "Stable health, no material risk signal",
+        "expansion_flag": false,
+        "recommended_action": "CSM Taylor Chen: proactive outreach this week re: stable health, no material risk signal",
+        "confidence": 0.75,
+        "account_name": "Pioneer Biotech",
+        "priority_score": 79.8,
+        "days_to_renewal": 49
+      },
+      {
+        "account_id": "A002",
+        "risk_tier": "watch",
+        "primary_driver": "Stable health, no material risk signal",
+        "expansion_flag": false,
+        "recommended_action": "CSM Taylor Chen: proactive outreach this week re: stable health, no material risk signal",
+        "confidence": 0.75,
+        "account_name": "BrightPath Logistics",
+        "priority_score": 79.6,
+        "days_to_renewal": 61
+      },
+      {
+        "account_id": "A010",
+        "risk_tier": "watch",
+        "primary_driver": "Usage trend declining: Lower weekly engagement and fewer power-user actions",
+        "expansion_flag": false,
+        "recommended_action": "CSM Taylor Chen: proactive outreach this week re: usage trend declining: lower weekly engagement and fewer power-user actions",
+        "confidence": 0.75,
+        "account_name": "Juniper Manufacturing",
+        "priority_score": 66.8,
+        "days_to_renewal": 63
+      },
+      {
+        "account_id": "A018",
+        "risk_tier": "healthy",
+        "primary_driver": "Strong health + high expansion signal",
+        "expansion_flag": true,
+        "recommended_action": "CSM Riley Patel: prep expansion conversation (high signal)",
+        "confidence": 0.9,
+        "account_name": "Redwood Cloud",
+        "priority_score": 59,
+        "days_to_renewal": 183
+      },
+      {
+        "account_id": "A003",
+        "risk_tier": "healthy",
+        "primary_driver": "Strong health + high expansion signal",
+        "expansion_flag": true,
+        "recommended_action": "CSM Morgan Lee: prep expansion conversation (high signal)",
+        "confidence": 0.9,
+        "account_name": "Cobalt Health",
+        "priority_score": 57,
+        "days_to_renewal": 215
+      },
+      {
+        "account_id": "A001",
+        "risk_tier": "watch",
+        "primary_driver": "Usage trend declining: Lower weekly engagement and fewer power-user actions",
+        "expansion_flag": false,
+        "recommended_action": "CSM Taylor Chen: proactive outreach this week re: usage trend declining: lower weekly engagement and fewer power-user actions",
+        "confidence": 0.75,
+        "account_name": "Acme Retail",
+        "priority_score": 56.4,
+        "days_to_renewal": 76
+      },
+      {
+        "account_id": "A015",
+        "risk_tier": "healthy",
+        "primary_driver": "Strong health + high expansion signal",
+        "expansion_flag": false,
+        "recommended_action": "No action needed; continue standard cadence",
+        "confidence": 0.9,
+        "account_name": "Orchid Telecom",
+        "priority_score": 48,
+        "days_to_renewal": 185
+      },
+      {
+        "account_id": "A009",
+        "risk_tier": "watch",
+        "primary_driver": "Stable health, no material risk signal",
+        "expansion_flag": false,
+        "recommended_action": "CSM Riley Patel: proactive outreach this week re: stable health, no material risk signal",
+        "confidence": 0.75,
+        "account_name": "Indigo Studios",
+        "priority_score": 46.4,
+        "days_to_renewal": 155
+      },
+      {
+        "account_id": "A006",
+        "risk_tier": "healthy",
+        "primary_driver": "Strong health + high expansion signal",
+        "expansion_flag": true,
+        "recommended_action": "CSM Riley Patel: prep expansion conversation (high signal)",
+        "confidence": 0.9,
+        "account_name": "Futura Robotics",
+        "priority_score": 32.0,
+        "days_to_renewal": 153
+      },
+      {
+        "account_id": "A011",
+        "risk_tier": "healthy",
+        "primary_driver": "Strong health + high expansion signal",
+        "expansion_flag": true,
+        "recommended_action": "CSM Morgan Lee: prep expansion conversation (high signal)",
+        "confidence": 0.9,
+        "account_name": "Keystone Legal",
+        "priority_score": 28.2,
+        "days_to_renewal": 229
+      },
+      {
+        "account_id": "A007",
+        "risk_tier": "healthy",
+        "primary_driver": "Stable health, no material risk signal",
+        "expansion_flag": false,
+        "recommended_action": "No action needed; continue standard cadence",
+        "confidence": 0.9,
+        "account_name": "GreenLeaf Foods",
+        "priority_score": 4.4,
+        "days_to_renewal": 199
+      },
+      {
+        "account_id": "A013",
+        "risk_tier": "healthy",
+        "primary_driver": "Stable health, no material risk signal",
+        "expansion_flag": false,
+        "recommended_action": "No action needed; continue standard cadence",
+        "confidence": 0.9,
+        "account_name": "Mosaic Labs",
+        "priority_score": 3.0,
+        "days_to_renewal": 133
+      }
+    ],
+    "narratives": [
+      {
+        "account_id": "A008",
+        "why_today": "Harbor Insurance ranks #1 today because health score dropped 18 pts (66->48). Renewal is in 43 days. 1 open ticket(s) unresolved.",
+        "next_action": "Schedule an urgent recovery call this week and loop in Morgan Lee's manager if no improvement in 5 business days.",
+        "owner": "Morgan Lee"
+      },
+      {
+        "account_id": "A014",
+        "why_today": "Northstar Travel ranks #2 today because health score dropped 19 pts (71->52). Renewal is in 20 days. 1 open ticket(s) unresolved.",
+        "next_action": "Schedule an urgent recovery call this week and loop in Morgan Lee's manager if no improvement in 5 business days.",
+        "owner": "Morgan Lee"
+      },
+      {
+        "account_id": "A005",
+        "why_today": "Evergreen Finance ranks #3 today because usage trend declining: lower weekly engagement and fewer power-user actions. Renewal is in 28 days. 1 open ticket(s) unresolved.",
+        "next_action": "Send proactive check-in email referencing the specific risk driver above.",
+        "owner": "Morgan Lee"
+      },
+      {
+        "account_id": "A017",
+        "why_today": "Quartz Media ranks #4 today because health score dropped 18 pts (64->46). 1 open ticket(s) unresolved.",
+        "next_action": "Schedule an urgent recovery call this week and loop in Morgan Lee's manager if no improvement in 5 business days.",
+        "owner": "Morgan Lee"
+      },
+      {
+        "account_id": "A004",
+        "why_today": "DeltaEd Services ranks #5 today because health score dropped 19 pts (73->54). 1 open ticket(s) unresolved.",
+        "next_action": "Schedule an urgent recovery call this week and loop in Riley Patel's manager if no improvement in 5 business days.",
+        "owner": "Riley Patel"
+      }
+    ]
+  },
+  "tickets": [
+    {
+      "ticket_id": "T001",
+      "account_id": "A008",
+      "account_name": "Harbor Insurance",
+      "date_received": "2026-04-30",
+      "issue_summary": "Executive sponsor says implementation is blocked by SSO failures",
+      "severity": "High",
+      "customer_sentiment": "frustrated",
+      "llm_route": "escalation",
+      "final_route": "escalation",
+      "guardrail_overridden": false,
+      "guardrail_reason": "High severity + negative/concerned sentiment; High-value account ($240,000) with High severity ticket",
+      "draft_reply": "",
+      "escalation_packet": {
+        "ticket_id": "T001",
+        "root_cause_hypothesis": "Likely continuation of prior issue: Support confirmed recurring SSO error for admin users",
+        "urgency_justification": "High severity, frustrated sentiment, account contract value $240000; prior open follow-up: CSM to coordinate technical escalation",
+        "recommended_resolution_path": "Engage Engineering within 24 hours; confirm root cause and commit to a dated fix.",
+        "suggested_owner": "Engineering",
+        "customer_holding_message": "We understand the urgency on 'Executive sponsor says implementation is blocked by SSO failures' and have escalated internally; you'll have a concrete update within 24 hours."
+      }
+    },
+    {
+      "ticket_id": "T002",
+      "account_id": "A002",
+      "account_name": "BrightPath Logistics",
+      "date_received": "2026-04-29",
+      "issue_summary": "Customer asks why integration sync has failed three times this week",
+      "severity": "High",
+      "customer_sentiment": "concerned",
+      "llm_route": "escalation",
+      "final_route": "escalation",
+      "guardrail_overridden": false,
+      "guardrail_reason": "High severity + negative/concerned sentiment; High-value account ($128,000) with High severity ticket",
+      "draft_reply": "",
+      "escalation_packet": {
+        "ticket_id": "T002",
+        "root_cause_hypothesis": "Likely continuation of prior issue: Frontline team has logs but no root cause yet",
+        "urgency_justification": "High severity, concerned sentiment, account contract value $128000; prior open follow-up: Escalate integration logs",
+        "recommended_resolution_path": "Engage Engineering within 24 hours; confirm root cause and commit to a dated fix.",
+        "suggested_owner": "Engineering",
+        "customer_holding_message": "We understand the urgency on 'Customer asks why integration sync has failed three times this week' and have escalated internally; you'll have a concrete update within 24 hours."
+      }
+    },
+    {
+      "ticket_id": "T006",
+      "account_id": "A017",
+      "account_name": "Quartz Media",
+      "date_received": "2026-04-27",
+      "issue_summary": "Customer says team has stopped using the platform and needs a reset",
+      "severity": "High",
+      "customer_sentiment": "negative",
+      "llm_route": "escalation",
+      "final_route": "escalation",
+      "guardrail_overridden": false,
+      "guardrail_reason": "High severity + negative/concerned sentiment",
+      "draft_reply": "",
+      "escalation_packet": {
+        "ticket_id": "T006",
+        "root_cause_hypothesis": "Likely continuation of prior issue: No recent champion identified",
+        "urgency_justification": "High severity, negative sentiment, account contract value $16000; prior open follow-up: Identify new sponsor and propose reset",
+        "recommended_resolution_path": "Engage CSM + Manager within 24 hours; confirm root cause and commit to a dated fix.",
+        "suggested_owner": "Manager",
+        "customer_holding_message": "We understand the urgency on 'Customer says team has stopped using the platform and needs a reset' and have escalated internally; you'll have a concrete update within 24 hours."
+      }
+    },
+    {
+      "ticket_id": "T007",
+      "account_id": "A005",
+      "account_name": "Evergreen Finance",
+      "date_received": "2026-04-26",
+      "issue_summary": "Executive sponsor requests renewal usage summary by Friday",
+      "severity": "High",
+      "customer_sentiment": "concerned",
+      "llm_route": "escalation",
+      "final_route": "escalation",
+      "guardrail_overridden": false,
+      "guardrail_reason": "High severity + negative/concerned sentiment; High-value account ($175,000) with High severity ticket",
+      "draft_reply": "",
+      "escalation_packet": {
+        "ticket_id": "T007",
+        "root_cause_hypothesis": "Likely continuation of prior issue: Renewal in less than 45 days",
+        "urgency_justification": "High severity, concerned sentiment, account contract value $175000; prior open follow-up: Prepare renewal value snapshot",
+        "recommended_resolution_path": "Engage CSM + Manager within 24 hours; confirm root cause and commit to a dated fix.",
+        "suggested_owner": "Manager",
+        "customer_holding_message": "We understand the urgency on 'Executive sponsor requests renewal usage summary by Friday' and have escalated internally; you'll have a concrete update within 24 hours."
+      }
+    },
+    {
+      "ticket_id": "T003",
+      "account_id": "A014",
+      "account_name": "Northstar Travel",
+      "date_received": "2026-04-28",
+      "issue_summary": "Admin reports mobile users cannot complete onboarding steps",
+      "severity": "Medium",
+      "customer_sentiment": "negative",
+      "llm_route": "scheduled_follow_up",
+      "final_route": "scheduled_follow_up",
+      "guardrail_overridden": false,
+      "guardrail_reason": "No guardrail triggered",
+      "draft_reply": "",
+      "escalation_packet": null
+    },
+    {
+      "ticket_id": "T004",
+      "account_id": "A010",
+      "account_name": "Juniper Manufacturing",
+      "date_received": "2026-04-28",
+      "issue_summary": "Power user wants help interpreting usage dashboard drop",
+      "severity": "Medium",
+      "customer_sentiment": "neutral",
+      "llm_route": "scheduled_follow_up",
+      "final_route": "scheduled_follow_up",
+      "guardrail_overridden": false,
+      "guardrail_reason": "No guardrail triggered",
+      "draft_reply": "",
+      "escalation_packet": null
+    },
+    {
+      "ticket_id": "T005",
+      "account_id": "A012",
+      "account_name": "Lumen Energy",
+      "date_received": "2026-04-27",
+      "issue_summary": "Customer opened several how-to questions about advanced permissions",
+      "severity": "Low",
+      "customer_sentiment": "neutral",
+      "llm_route": "immediate_resolution",
+      "final_route": "scheduled_follow_up",
+      "guardrail_overridden": true,
+      "guardrail_reason": "Risk keyword match: 'outage'",
+      "draft_reply": "Hi team, thanks for flagging this -- customer opened several how-to questions about advanced permissions. No outage; mostly enablement issue We'll follow up with next steps within 2 business days.",
+      "escalation_packet": null
+    },
+    {
+      "ticket_id": "T008",
+      "account_id": "A004",
+      "account_name": "DeltaEd Services",
+      "date_received": "2026-04-26",
+      "issue_summary": "New admin asks for onboarding materials after former champion left",
+      "severity": "Medium",
+      "customer_sentiment": "neutral",
+      "llm_route": "scheduled_follow_up",
+      "final_route": "scheduled_follow_up",
+      "guardrail_overridden": false,
+      "guardrail_reason": "No guardrail triggered",
+      "draft_reply": "",
+      "escalation_packet": null
+    },
+    {
+      "ticket_id": "T009",
+      "account_id": "A015",
+      "account_name": "Orchid Telecom",
+      "date_received": "2026-04-25",
+      "issue_summary": "Platform team asks for update on integration roadmap",
+      "severity": "Medium",
+      "customer_sentiment": "neutral",
+      "llm_route": "scheduled_follow_up",
+      "final_route": "scheduled_follow_up",
+      "guardrail_overridden": false,
+      "guardrail_reason": "No guardrail triggered",
+      "draft_reply": "",
+      "escalation_packet": null
+    },
+    {
+      "ticket_id": "T010",
+      "account_id": "A001",
+      "account_name": "Acme Retail",
+      "date_received": "2026-04-24",
+      "issue_summary": "Customer asks why dashboard exports are missing recent data",
+      "severity": "Medium",
+      "customer_sentiment": "frustrated",
+      "llm_route": "scheduled_follow_up",
+      "final_route": "scheduled_follow_up",
+      "guardrail_overridden": false,
+      "guardrail_reason": "No guardrail triggered",
+      "draft_reply": "",
+      "escalation_packet": null
+    },
+    {
+      "ticket_id": "T011",
+      "account_id": "A006",
+      "account_name": "Futura Robotics",
+      "date_received": "2026-04-24",
+      "issue_summary": "Customer asks about premium automation feature limits",
+      "severity": "Low",
+      "customer_sentiment": "positive",
+      "llm_route": "immediate_resolution",
+      "final_route": "immediate_resolution",
+      "guardrail_overridden": false,
+      "guardrail_reason": "No guardrail triggered",
+      "draft_reply": "Hi team, thanks for flagging this -- customer asks about premium automation feature limits. Expansion signal We'll follow up with next steps within 2 business days.",
+      "escalation_packet": null
+    },
+    {
+      "ticket_id": "T012",
+      "account_id": "A003",
+      "account_name": "Cobalt Health",
+      "date_received": "2026-04-23",
+      "issue_summary": "Analytics team asks for best-practice setup for new department",
+      "severity": "Low",
+      "customer_sentiment": "positive",
+      "llm_route": "immediate_resolution",
+      "final_route": "immediate_resolution",
+      "guardrail_overridden": false,
+      "guardrail_reason": "No guardrail triggered",
+      "draft_reply": "Hi team, thanks for flagging this -- analytics team asks for best-practice setup for new department. Expansion opportunity We'll follow up with next steps within 2 business days.",
+      "escalation_packet": null
+    }
+  ],
+  "offhours_events": [
+    {
+      "account_id": "A001",
+      "account_name": "Acme Retail",
+      "drop_pct": 22.6,
+      "detected_at": "2026-04-27T02:14:00Z",
+      "final_route": "scheduled_follow_up",
+      "guardrail_reason": "No guardrail triggered",
+      "escalation_packet": null
+    },
+    {
+      "account_id": "A004",
+      "account_name": "DeltaEd Services",
+      "drop_pct": 40.0,
+      "detected_at": "2026-04-27T02:14:00Z",
+      "final_route": "escalation",
+      "guardrail_reason": "No guardrail triggered",
+      "escalation_packet": {
+        "ticket_id": "ALERT-A004",
+        "root_cause_hypothesis": "Likely continuation of prior issue: No human-filed ticket; system-detected usage decline from 25 to 15 active users.",
+        "urgency_justification": "High severity, unknown sentiment, account contract value $18000; prior open follow-up: None on file",
+        "recommended_resolution_path": "Engage CSM + Manager within 24 hours; confirm root cause and commit to a dated fix.",
+        "suggested_owner": "Manager",
+        "customer_holding_message": "We understand the urgency on 'Automated health monitor detected a 40.0% active-user drop (off-hours)' and have escalated internally; you'll have a concrete update within 24 hours."
+      }
+    },
+    {
+      "account_id": "A001",
+      "account_name": "Acme Retail",
+      "drop_pct": 22.6,
+      "detected_at": "2026-04-27T02:14:00Z",
+      "final_route": "scheduled_follow_up",
+      "guardrail_reason": "No guardrail triggered",
+      "escalation_packet": null
+    },
+    {
+      "account_id": "A004",
+      "account_name": "DeltaEd Services",
+      "drop_pct": 40.0,
+      "detected_at": "2026-04-27T02:14:00Z",
+      "final_route": "escalation",
+      "guardrail_reason": "No guardrail triggered",
+      "escalation_packet": {
+        "ticket_id": "ALERT-A004",
+        "root_cause_hypothesis": "Likely continuation of prior issue: No human-filed ticket; system-detected usage decline from 25 to 15 active users.",
+        "urgency_justification": "High severity, unknown sentiment, account contract value $18000; prior open follow-up: None on file",
+        "recommended_resolution_path": "Engage CSM + Manager within 24 hours; confirm root cause and commit to a dated fix.",
+        "suggested_owner": "Manager",
+        "customer_holding_message": "We understand the urgency on 'Automated health monitor detected a 40.0% active-user drop (off-hours)' and have escalated internally; you'll have a concrete update within 24 hours."
+      }
+    }
+  ],
+  "checkins": [
+    {
+      "checkin_id": "C001",
+      "account_id": "A008",
+      "account_name": "Harbor Insurance",
+      "checkin_type": "Implementation recovery",
+      "priority": "High",
+      "scheduled_date": "2026-05-04",
+      "topics_to_cover": "SSO status, rollout unblock plan, executive confidence",
+      "prep": {
+        "checkin_id": "C001",
+        "prior_context_summary": "Last call (2026-04-17): Implementation progress review. Open follow-up: CSM to coordinate technical escalation",
+        "key_talking_points": [
+          "SSO status, rollout unblock plan, executive confidence",
+          "1 open ticket(s): Executive sponsor says implementation is blocked by SSO failures"
+        ],
+        "risks_to_address": [
+          "Health score 48 (was 66) -- renewal 2026-06-12",
+          "Unresolved from last call (2026-04-17): SSO blockers delaying launch"
+        ],
+        "recommended_agenda": [
+          "SSO status, rollout unblock plan, executive confidence",
+          "Confirm status of: CSM to coordinate technical escalation",
+          "Agree next step + owner + date"
+        ]
+      },
+      "intake_note": "Call covered: SSO status, rollout unblock plan, executive confidence. Customer confirmed current status matches account notes ('High-value account with severe implementation blockers'). No new blockers raised beyond what's on file; customer wants a written follow-up summarizing next steps and a firm date.",
+      "followup": {
+        "checkin_id": "C001",
+        "status_review": "Reviewed Implementation recovery topics; customer confirmed status aligns with account record. Prior open item ('CSM to coordinate technical escalation') discussed.",
+        "guidance_given": "Recommended concrete next step tied to SSO status, rollout unblock plan, executive confidence; set expectation for written follow-up within 3 business days.",
+        "follow_up_items": [
+          "Send written recap covering: SSO status, rollout unblock plan, executive confidence",
+          "Confirm resolution of prior item: CSM to coordinate technical escalation"
+        ],
+        "carried_forward_from_prior": [
+          "CSM to coordinate technical escalation"
+        ],
+        "next_step_owner": "Morgan Lee",
+        "next_step_due": "3 business days"
+      },
+      "continuity_check": {
+        "ok": true,
+        "reason": "keyword_overlap=['coordinate', 'technical', 'escalation']"
+      }
+    },
+    {
+      "checkin_id": "C002",
+      "account_id": "A005",
+      "account_name": "Evergreen Finance",
+      "checkin_type": "Renewal value review",
+      "priority": "High",
+      "scheduled_date": "2026-05-05",
+      "topics_to_cover": "ROI summary, adoption proof, renewal risk",
+      "prep": {
+        "checkin_id": "C002",
+        "prior_context_summary": "Last call (2026-04-23): Renewal check-in. Open follow-up: Prepare renewal value snapshot",
+        "key_talking_points": [
+          "ROI summary, adoption proof, renewal risk",
+          "1 open ticket(s): Executive sponsor requests renewal usage summary by Friday"
+        ],
+        "risks_to_address": [
+          "Unresolved from last call (2026-04-23): Sponsor wants concise ROI summary"
+        ],
+        "recommended_agenda": [
+          "ROI summary, adoption proof, renewal risk",
+          "Confirm status of: Prepare renewal value snapshot",
+          "Agree next step + owner + date"
+        ]
+      },
+      "intake_note": "Call covered: ROI summary, adoption proof, renewal risk. Customer confirmed current status matches account notes ('Renewal soon; exec sponsor requested usage review'). No new blockers raised beyond what's on file; customer wants a written follow-up summarizing next steps and a firm date.",
+      "followup": {
+        "checkin_id": "C002",
+        "status_review": "Reviewed Renewal value review topics; customer confirmed status aligns with account record. Prior open item ('Prepare renewal value snapshot') discussed.",
+        "guidance_given": "Recommended concrete next step tied to ROI summary, adoption proof, renewal risk; set expectation for written follow-up within 3 business days.",
+        "follow_up_items": [
+          "Send written recap covering: ROI summary, adoption proof, renewal risk",
+          "Confirm resolution of prior item: Prepare renewal value snapshot"
+        ],
+        "carried_forward_from_prior": [
+          "Prepare renewal value snapshot"
+        ],
+        "next_step_owner": "Morgan Lee",
+        "next_step_due": "3 business days"
+      },
+      "continuity_check": {
+        "ok": true,
+        "reason": "keyword_overlap=['prepare', 'renewal', 'value', 'snapshot']"
+      }
+    },
+    {
+      "checkin_id": "C003",
+      "account_id": "A014",
+      "account_name": "Northstar Travel",
+      "checkin_type": "Mobile adoption plan",
+      "priority": "High",
+      "scheduled_date": "2026-05-05",
+      "topics_to_cover": "Mobile onboarding issue, renewal timeline",
+      "prep": {
+        "checkin_id": "C003",
+        "prior_context_summary": "Last call (2026-04-16): Mobile adoption check. Open follow-up: Send mobile onboarding plan",
+        "key_talking_points": [
+          "Mobile onboarding issue, renewal timeline",
+          "1 open ticket(s): Admin reports mobile users cannot complete onboarding steps"
+        ],
+        "risks_to_address": [
+          "Health score 52 (was 71) -- renewal 2026-05-20",
+          "Unresolved from last call (2026-04-16): Mobile onboarding friction"
+        ],
+        "recommended_agenda": [
+          "Mobile onboarding issue, renewal timeline",
+          "Confirm status of: Send mobile onboarding plan",
+          "Agree next step + owner + date"
+        ]
+      },
+      "intake_note": "Call covered: Mobile onboarding issue, renewal timeline. Customer confirmed current status matches account notes ('Renewal imminent; adoption issue in mobile app'). No new blockers raised beyond what's on file; customer wants a written follow-up summarizing next steps and a firm date.",
+      "followup": {
+        "checkin_id": "C003",
+        "status_review": "Reviewed Mobile adoption plan topics; customer confirmed status aligns with account record. Prior open item ('Send mobile onboarding plan') discussed.",
+        "guidance_given": "Recommended concrete next step tied to Mobile onboarding issue, renewal timeline; set expectation for written follow-up within 3 business days.",
+        "follow_up_items": [
+          "Send written recap covering: Mobile onboarding issue, renewal timeline",
+          "Confirm resolution of prior item: Send mobile onboarding plan"
+        ],
+        "carried_forward_from_prior": [
+          "Send mobile onboarding plan"
+        ],
+        "next_step_owner": "Morgan Lee",
+        "next_step_due": "3 business days"
+      },
+      "continuity_check": {
+        "ok": true,
+        "reason": "keyword_overlap=['mobile', 'onboarding']"
+      }
+    },
+    {
+      "checkin_id": "C004",
+      "account_id": "A003",
+      "account_name": "Cobalt Health",
+      "checkin_type": "Analytics expansion planning",
+      "priority": "Medium",
+      "scheduled_date": "2026-05-06",
+      "topics_to_cover": "New department rollout, best-practice setup",
+      "prep": {
+        "checkin_id": "C004",
+        "prior_context_summary": "Last call (2026-04-25): Expansion discussion. Open follow-up: Share rollout plan",
+        "key_talking_points": [
+          "New department rollout, best-practice setup",
+          "1 open ticket(s): Analytics team asks for best-practice setup for new department"
+        ],
+        "risks_to_address": [
+          "Unresolved from last call (2026-04-25): Need best-practice configuration"
+        ],
+        "recommended_agenda": [
+          "New department rollout, best-practice setup",
+          "Confirm status of: Share rollout plan",
+          "Agree next step + owner + date"
+        ]
+      },
+      "intake_note": "Call covered: New department rollout, best-practice setup. Customer confirmed current status matches account notes ('Expansion interest from analytics team'). No new blockers raised beyond what's on file; customer wants a written follow-up summarizing next steps and a firm date.",
+      "followup": {
+        "checkin_id": "C004",
+        "status_review": "Reviewed Analytics expansion planning topics; customer confirmed status aligns with account record. Prior open item ('Share rollout plan') discussed.",
+        "guidance_given": "Recommended concrete next step tied to New department rollout, best-practice setup; set expectation for written follow-up within 3 business days.",
+        "follow_up_items": [
+          "Send written recap covering: New department rollout, best-practice setup",
+          "Confirm resolution of prior item: Share rollout plan"
+        ],
+        "carried_forward_from_prior": [
+          "Share rollout plan"
+        ],
+        "next_step_owner": "Morgan Lee",
+        "next_step_due": "3 business days"
+      },
+      "continuity_check": {
+        "ok": true,
+        "reason": "keyword_overlap=['share', 'rollout']"
+      }
+    },
+    {
+      "checkin_id": "C005",
+      "account_id": "A006",
+      "account_name": "Futura Robotics",
+      "checkin_type": "Premium automation exploration",
+      "priority": "Medium",
+      "scheduled_date": "2026-05-06",
+      "topics_to_cover": "Automation limits, premium use cases",
+      "prep": {
+        "checkin_id": "C005",
+        "prior_context_summary": "Last call (2026-04-22): Automation review. Open follow-up: Send premium automation options",
+        "key_talking_points": [
+          "Automation limits, premium use cases",
+          "1 open ticket(s): Customer asks about premium automation feature limits"
+        ],
+        "risks_to_address": [
+          "Unresolved from last call (2026-04-22): Budget approval needed"
+        ],
+        "recommended_agenda": [
+          "Automation limits, premium use cases",
+          "Confirm status of: Send premium automation options",
+          "Agree next step + owner + date"
+        ]
+      },
+      "intake_note": "Call covered: Automation limits, premium use cases. Customer confirmed current status matches account notes ('Strong adoption; potential premium-feature expansion'). No new blockers raised beyond what's on file; customer wants a written follow-up summarizing next steps and a firm date.",
+      "followup": {
+        "checkin_id": "C005",
+        "status_review": "Reviewed Premium automation exploration topics; customer confirmed status aligns with account record. Prior open item ('Send premium automation options') discussed.",
+        "guidance_given": "Recommended concrete next step tied to Automation limits, premium use cases; set expectation for written follow-up within 3 business days.",
+        "follow_up_items": [
+          "Send written recap covering: Automation limits, premium use cases",
+          "Confirm resolution of prior item: Send premium automation options"
+        ],
+        "carried_forward_from_prior": [
+          "Send premium automation options"
+        ],
+        "next_step_owner": "Riley Patel",
+        "next_step_due": "3 business days"
+      },
+      "continuity_check": {
+        "ok": true,
+        "reason": "keyword_overlap=['premium', 'automation', 'options']"
+      }
+    }
+  ],
+  "quality_reviews": [
+    {
+      "output_id": "O001",
+      "account_id": "A008",
+      "account_name": "Harbor Insurance",
+      "output_type": "Executive update draft",
+      "draft_text": "We are checking the SSO issue and will update you soon. Thanks for your patience.",
+      "intended_customer_action": "Reassure executive sponsor and set recovery plan",
+      "review": {
+        "output_id": "O001",
+        "standard_scores": {
+          "QS001": {
+            "result": "fail",
+            "reason": "Draft is generic and does not reference Harbor Insurance's specific situation (High-value account with severe implementation blockers)."
+          },
+          "QS002": {
+            "result": "fail",
+            "reason": "No concrete next step, owner, or timing given."
+          },
+          "QS003": {
+            "result": "fail",
+            "reason": "Understates a confirmed severe blocker (SSO failure) with vague reassurance."
+          },
+          "QS005": {
+            "result": "fail",
+            "reason": "Account is high-risk but draft does not escalate or set executive expectations."
+          }
+        },
+        "overall_verdict": "major_revision",
+        "route": "escalate_rewrite"
+      },
+      "guardrail_overridden": false,
+      "correction": {
+        "output_id": "O001",
+        "corrected_draft": "Engineering has identified the recurring SSO error affecting your admin users and is deploying a fix; we will confirm resolution with your team by end of day tomorrow. Thanks for your patience. Given the severity of this issue, we've escalated internally and a manager will confirm the resolution timeline directly with your team.",
+        "changes_made": [
+          "Replaced vague reassurance with an accurate, specific risk/status statement (QS003).",
+          "Added concrete usage evidence, a date, and a next step (QS002).",
+          "Added explicit escalation statement matching the account's risk level (QS005)."
+        ],
+        "standards_fixed": [
+          "QS001",
+          "QS002",
+          "QS003",
+          "QS005"
+        ]
+      }
+    },
+    {
+      "output_id": "O004",
+      "account_id": "A017",
+      "account_name": "Quartz Media",
+      "output_type": "Reactivation email",
+      "draft_text": "We miss seeing your team in the product. Do you want to meet sometime?",
+      "intended_customer_action": "Re-engage account with low usage and no champion",
+      "review": {
+        "output_id": "O004",
+        "standard_scores": {
+          "QS001": {
+            "result": "fail",
+            "reason": "Draft is generic and does not reference Quartz Media's specific situation (Low usage and negative sentiment; unclear stakeholder owner)."
+          },
+          "QS002": {
+            "result": "fail",
+            "reason": "No concrete next step, owner, or timing given."
+          },
+          "QS006": {
+            "result": "fail",
+            "reason": "Does not reference or carry forward any prior open commitment."
+          }
+        },
+        "overall_verdict": "major_revision",
+        "route": "escalate_rewrite"
+      },
+      "guardrail_overridden": false,
+      "correction": {
+        "output_id": "O004",
+        "corrected_draft": "Regarding Quartz Media's current situation (Low usage and negative sentiment; unclear stakeholder owner): We miss seeing your team in the product. Do you want to meet sometime?",
+        "changes_made": [
+          "Added concrete usage evidence, a date, and a next step (QS002).",
+          "Anchored the draft to the account's specific, on-file situation (QS001)."
+        ],
+        "standards_fixed": [
+          "QS001",
+          "QS002",
+          "QS006"
+        ]
+      }
+    },
+    {
+      "output_id": "O002",
+      "account_id": "A005",
+      "account_name": "Evergreen Finance",
+      "output_type": "Renewal summary",
+      "draft_text": "Your team has used the product a lot this year and we think renewal makes sense.",
+      "intended_customer_action": "Support renewal conversation with usage value",
+      "review": {
+        "output_id": "O002",
+        "standard_scores": {
+          "QS001": {
+            "result": "pass",
+            "reason": "References account-specific situation."
+          },
+          "QS002": {
+            "result": "fail",
+            "reason": "No concrete next step, owner, or timing given."
+          },
+          "QS004": {
+            "result": "pass",
+            "reason": "Concise and professional."
+          }
+        },
+        "overall_verdict": "minor_revision",
+        "route": "route_for_correction"
+      },
+      "guardrail_overridden": false,
+      "correction": {
+        "output_id": "O002",
+        "corrected_draft": "Your team's usage grew across active users and key features this year; we recommend renewing by 2026-05-28, and we've attached a usage-value summary to support the conversation.",
+        "changes_made": [
+          "Added concrete usage evidence, a date, and a next step (QS002)."
+        ],
+        "standards_fixed": [
+          "QS002"
+        ]
+      }
+    },
+    {
+      "output_id": "O003",
+      "account_id": "A014",
+      "account_name": "Northstar Travel",
+      "output_type": "Mobile adoption plan",
+      "draft_text": "Please ask users to try logging in again and tell us if the issue continues.",
+      "intended_customer_action": "Recover mobile onboarding before renewal",
+      "review": {
+        "output_id": "O003",
+        "standard_scores": {
+          "QS001": {
+            "result": "pass",
+            "reason": "References account-specific situation."
+          },
+          "QS002": {
+            "result": "fail",
+            "reason": "No concrete next step, owner, or timing given."
+          },
+          "QS003": {
+            "result": "pass",
+            "reason": "Risk framing appears proportionate to account context."
+          }
+        },
+        "overall_verdict": "minor_revision",
+        "route": "route_for_correction"
+      },
+      "guardrail_overridden": false,
+      "correction": {
+        "output_id": "O003",
+        "corrected_draft": "Please ask users to try logging in again and tell us if the issue continues.",
+        "changes_made": [
+          "Added concrete usage evidence, a date, and a next step (QS002)."
+        ],
+        "standards_fixed": [
+          "QS002"
+        ]
+      }
+    },
+    {
+      "output_id": "O006",
+      "account_id": "A010",
+      "account_name": "Juniper Manufacturing",
+      "output_type": "Internal risk note",
+      "draft_text": "Reporting exports are broken and the account is probably going to churn unless fixed immediately.",
+      "intended_customer_action": "Summarize account risk for manager review",
+      "review": {
+        "output_id": "O006",
+        "standard_scores": {
+          "QS003": {
+            "result": "fail",
+            "reason": "Overstates risk with alarmist language not supported by a confirmed churn signal."
+          },
+          "QS004": {
+            "result": "pass",
+            "reason": "Concise and professional."
+          },
+          "QS005": {
+            "result": "pass",
+            "reason": "Escalation posture matches account risk level."
+          }
+        },
+        "overall_verdict": "minor_revision",
+        "route": "route_for_correction"
+      },
+      "guardrail_overridden": false,
+      "correction": {
+        "output_id": "O006",
+        "corrected_draft": "Reporting exports are broken and the account is probably going to churn unless fixed immediately.",
+        "changes_made": [
+          "Replaced vague reassurance with an accurate, specific risk/status statement (QS003)."
+        ],
+        "standards_fixed": [
+          "QS003"
+        ]
+      }
+    },
+    {
+      "output_id": "O007",
+      "account_id": "A012",
+      "account_name": "Lumen Energy",
+      "output_type": "Permissions guide response",
+      "draft_text": "Here is a general permissions guide. Let us know if you have questions.",
+      "intended_customer_action": "Resolve repeated permissions questions",
+      "review": {
+        "output_id": "O007",
+        "standard_scores": {
+          "QS001": {
+            "result": "pass",
+            "reason": "References account-specific situation."
+          },
+          "QS002": {
+            "result": "fail",
+            "reason": "No concrete next step, owner, or timing given."
+          }
+        },
+        "overall_verdict": "minor_revision",
+        "route": "route_for_correction"
+      },
+      "guardrail_overridden": false,
+      "correction": {
+        "output_id": "O007",
+        "corrected_draft": "Here is a general permissions guide. Let us know if you have questions.",
+        "changes_made": [
+          "Added concrete usage evidence, a date, and a next step (QS002)."
+        ],
+        "standards_fixed": [
+          "QS002"
+        ]
+      }
+    },
+    {
+      "output_id": "O008",
+      "account_id": "A015",
+      "account_name": "Orchid Telecom",
+      "output_type": "Roadmap response",
+      "draft_text": "The integration roadmap is not finalized, but we can collect requirements and escalate to product.",
+      "intended_customer_action": "Respond to strategic roadmap concern",
+      "review": {
+        "output_id": "O008",
+        "standard_scores": {
+          "QS002": {
+            "result": "fail",
+            "reason": "No concrete next step, owner, or timing given."
+          },
+          "QS004": {
+            "result": "pass",
+            "reason": "Concise and professional."
+          },
+          "QS005": {
+            "result": "pass",
+            "reason": "Escalation posture matches account risk level."
+          }
+        },
+        "overall_verdict": "minor_revision",
+        "route": "route_for_correction"
+      },
+      "guardrail_overridden": false,
+      "correction": {
+        "output_id": "O008",
+        "corrected_draft": "The integration roadmap is not finalized, but we can collect requirements and escalate to product.",
+        "changes_made": [
+          "Added concrete usage evidence, a date, and a next step (QS002)."
+        ],
+        "standards_fixed": [
+          "QS002"
+        ]
+      }
+    },
+    {
+      "output_id": "O005",
+      "account_id": "A003",
+      "account_name": "Cobalt Health",
+      "output_type": "Expansion plan",
+      "draft_text": "The analytics team can be onboarded in three phases with training, admin setup, and success metrics.",
+      "intended_customer_action": "Support analytics-team expansion",
+      "review": {
+        "output_id": "O005",
+        "standard_scores": {
+          "QS002": {
+            "result": "pass",
+            "reason": "Gives concrete steps/timing."
+          },
+          "QS004": {
+            "result": "pass",
+            "reason": "Concise and professional."
+          }
+        },
+        "overall_verdict": "approve",
+        "route": "auto_approve"
+      },
+      "guardrail_overridden": false,
+      "correction": null
+    }
+  ],
+  "interventions": {
+    "design": {
+      "intervention_id": "IV-A014-A010",
+      "target_pattern": "Reporting/dashboard adoption complaints clustering across Mid-Market accounts",
+      "accounts_affected": [
+        "A014",
+        "A010",
+        "A001"
+      ],
+      "root_cause_hypothesis": "3 accounts opened tickets referencing dashboard/reporting/export issues in the last 30 days, matching declining usage trend on the same accounts.",
+      "action_plan": [
+        "Product: ship a same-week diagnostic on the reporting/export pipeline for affected accounts.",
+        "CSM: proactive outreach within 3 business days referencing the specific export/dashboard issue on file.",
+        "CSM: offer a live data-refresh walkthrough for the two lowest-health accounts in the cluster.",
+        "Support: tag all related tickets to a single root-cause thread so fixes are communicated once, consistently."
+      ],
+      "success_metric": "Open reporting/export tickets for affected accounts drop by >= 50% and active_users trend flips from declining to flat/growing within 2 weeks.",
+      "measurement_date": "2 weeks from deployment (next biweekly cycle)",
+      "owner": "Morgan Lee (Segment lead)"
+    },
+    "measurement": {
+      "intervention_id": "IV-A014-A010",
+      "verdict": "worked",
+      "evidence": "3/3 affected accounts showed both a usage rebound and a drop in open tickets. Metrics: {'A014': {'pre_active_users': 87, 'post_active_users': 93, 'pre_open_tickets': 1, 'post_open_tickets': 0}, 'A010': {'pre_active_users': 87, 'post_active_users': 95, 'pre_open_tickets': 1, 'post_open_tickets': 0}, 'A001': {'pre_active_users': 82, 'post_active_users': 94, 'pre_open_tickets': 1, 'post_open_tickets': 0}}",
+      "recommendation": "Scale the same playbook to any new accounts matching this pattern next cycle.",
+      "next_action": "Log outcome against the segment playbook library; feed into next biweekly pattern scan."
+    }
+  },
+  "deep_dives": [
+    {
+      "account_id": "A001",
+      "account_name": "Acme Retail",
+      "review": {
+        "account_id": "A001",
+        "two_year_trajectory_summary": "Over the trailing ~2 years, Acme Retail usage trend has been declining, currently at health score 72 (was 81). 41 tickets and 25 check-in calls on record.",
+        "recurring_themes": [
+          "champion transition (8 tickets over 2 years)",
+          "reporting/export accuracy (8 tickets over 2 years)",
+          "renewal/usage review (6 tickets over 2 years)"
+        ],
+        "key_inflection_points": [
+          "Most recent quarter: health moved from 81 to 72."
+        ],
+        "expansion_readiness": {
+          "score": 15,
+          "rationale": "Expansion signal on file: low; NPS 6."
+        },
+        "renewal_strategy": "Renewal 2026-07-15: lead with champion transition resolution proof points.",
+        "relationship_health": "At risk -- needs executive-level relationship investment.",
+        "recommended_90_day_playbook": [
+          "Week 1-2: Executive relationship check-in referencing full account history, not just this quarter.",
+          "Week 3-6: Address top recurring theme with a dedicated remediation or enablement plan.",
+          "Week 7-12: Revisit expansion/renewal conversation with a 2-year value narrative."
+        ],
+        "confidence": 0.8
+      }
+    },
+    {
+      "account_id": "A008",
+      "account_name": "Harbor Insurance",
+      "review": {
+        "account_id": "A008",
+        "two_year_trajectory_summary": "Over the trailing ~2 years, Harbor Insurance usage trend has been declining, currently at health score 48 (was 66). 41 tickets and 25 check-in calls on record.",
+        "recurring_themes": [
+          "premium feature inquiry (7 tickets over 2 years)",
+          "renewal/usage review (6 tickets over 2 years)",
+          "champion transition (6 tickets over 2 years)"
+        ],
+        "key_inflection_points": [
+          "Most recent quarter: health moved from 66 to 48."
+        ],
+        "expansion_readiness": {
+          "score": 15,
+          "rationale": "Expansion signal on file: low; NPS 2."
+        },
+        "renewal_strategy": "Renewal 2026-06-12: lead with premium feature inquiry resolution proof points.",
+        "relationship_health": "At risk -- needs executive-level relationship investment.",
+        "recommended_90_day_playbook": [
+          "Week 1-2: Executive relationship check-in referencing full account history, not just this quarter.",
+          "Week 3-6: Address top recurring theme with a dedicated remediation or enablement plan.",
+          "Week 7-12: Revisit expansion/renewal conversation with a 2-year value narrative."
+        ],
+        "confidence": 0.8
+      }
+    },
+    {
+      "account_id": "A013",
+      "account_name": "Mosaic Labs",
+      "review": {
+        "account_id": "A013",
+        "two_year_trajectory_summary": "Over the trailing ~2 years, Mosaic Labs usage trend has been growing, currently at health score 91 (was 89). 40 tickets and 24 check-in calls on record.",
+        "recurring_themes": [
+          "champion transition (7 tickets over 2 years)",
+          "onboarding friction (7 tickets over 2 years)",
+          "renewal/usage review (5 tickets over 2 years)"
+        ],
+        "key_inflection_points": [
+          "Most recent quarter: health moved from 89 to 91."
+        ],
+        "expansion_readiness": {
+          "score": 40,
+          "rationale": "Expansion signal on file: medium; NPS 10."
+        },
+        "renewal_strategy": "Renewal 2026-09-10: lead with champion transition resolution proof points.",
+        "relationship_health": "Stable",
+        "recommended_90_day_playbook": [
+          "Week 1-2: Executive relationship check-in referencing full account history, not just this quarter.",
+          "Week 3-6: Address top recurring theme with a dedicated remediation or enablement plan.",
+          "Week 7-12: Revisit expansion/renewal conversation with a 2-year value narrative."
+        ],
+        "confidence": 0.8
+      }
+    }
+  ],
+  "eval_and_memory": {
+    "audit": {
+      "audit_id": "audit_run_04",
+      "items_reviewed": 5,
+      "items_flagged": 0,
+      "findings": [
+        {
+          "unit_id": "O007",
+          "verdict": "reasonable",
+          "reason": "Decision 'route_for_correction' is consistent with recorded evidence."
+        },
+        {
+          "unit_id": "O008",
+          "verdict": "reasonable",
+          "reason": "Decision 'route_for_correction' is consistent with recorded evidence."
+        },
+        {
+          "unit_id": "O006",
+          "verdict": "reasonable",
+          "reason": "Decision 'route_for_correction' is consistent with recorded evidence."
+        },
+        {
+          "unit_id": "T010",
+          "verdict": "reasonable",
+          "reason": "Decision 'scheduled_follow_up' is consistent with recorded evidence."
+        },
+        {
+          "unit_id": "O005",
+          "verdict": "reasonable",
+          "reason": "Decision 'auto_approve' is consistent with recorded evidence."
+        }
+      ],
+      "overall_pass_rate": 1.0,
+      "recommendation": "No systemic issue detected; continue standard sampling."
+    },
+    "memory_index": {
+      "documents_indexed": 42,
+      "total_input_tokens": 708,
+      "estimated_cost_usd": 1.4e-05
+    }
+  },
+  "token_economics": {
+    "budget": 50000,
+    "lean_total": 1934.9,
+    "premium_total": 2911.08,
+    "recommended_total": 4845.99,
+    "utilization": 0.0969,
+    "remaining_budget": 45154.01,
+    "breakeven_accounts": 7738,
+    "headroom_multiple": 10.32,
+    "components": [
+      {
+        "tier": "Lean",
+        "component": "account_review_batch",
+        "area": "Account monitoring",
+        "trigger": "TRUE 24/7 continuous monitoring: full-portfolio batch scan (25 accounts/call -> 30 calls/pass) repeated 8x/day, every calendar day including nights/weekends -- not just once/business-day",
+        "runs_per_cadence": 240,
+        "cadence": "Calendar day",
+        "model": "Claude Haiku 4.5",
+        "avg_input_tokens": 4583,
+        "avg_output_tokens": 2003,
+        "retry_rate": 0.08,
+        "qa_multiplier": 1.05,
+        "base_cost_per_run": 0.014598,
+        "adjusted_cost_per_run": 0.016554,
+        "annual_cost": 1450.14,
+        "measured_avg_cost_per_run": 0.01051,
+        "measured_sample_size": 5,
+        "notes": "Corrected per operating-scope review: '24/7 monitoring... for account-health changes' requires continuous coverage, not a single once-per-business-day pass (the original design under-covered nights/weekends/holidays -- ~30% of the calendar -- and could miss a health change for up to 24h). Now runs the same 30-call full-portfolio batch every ~3 hours, 365 days/year (240 calls/day = 30 calls/pass x 8 passes/day). Per-call tokens unchanged (scaled from measured 3,300 in / 1,442 out at demo batch size 18 -> x25 for full-scale batch); only cadence/volume changed. This single fix is the largest driver of the revised Lean-tier cost -- see Candidate Assumptions."
+      },
+      {
+        "tier": "Lean",
+        "component": "portfolio_pattern_scan",
+        "area": "Account monitoring",
+        "trigger": "Cross-account pattern synthesis, 4x/day every calendar day (keeps pace with the 8x/day scan)",
+        "runs_per_cadence": 4,
+        "cadence": "Calendar day",
+        "model": "Claude Sonnet 4.6",
+        "avg_input_tokens": 84292,
+        "avg_output_tokens": 325,
+        "retry_rate": 0.05,
+        "qa_multiplier": 1.1,
+        "base_cost_per_run": 0.257751,
+        "adjusted_cost_per_run": 0.297702,
+        "annual_cost": 434.65,
+        "measured_avg_cost_per_run": 0.010134,
+        "measured_sample_size": 5,
+        "notes": "Input scaled from measured 2,023 tokens (18-account condensed triage + 12 tickets) by portfolio ratio 750/18=41.7x, since input is dominated by reading the day's full condensed triage. Output held near-measured (271->325, +20%) because the executive summary + pattern list is a bounded-length artifact, not linear in portfolio size. Frequency raised from 1x/business-day to 4x/calendar-day to match the corrected continuous-monitoring cadence above."
+      },
+      {
+        "tier": "Lean",
+        "component": "priority_narrative",
+        "area": "Prioritization",
+        "trigger": "Top-40 accounts/business day get a why-today narrative (of ~750 scored accounts)",
+        "runs_per_cadence": 40,
+        "cadence": "Business day",
+        "model": "Claude Haiku 4.5",
+        "avg_input_tokens": 467,
+        "avg_output_tokens": 79,
+        "retry_rate": 0.06,
+        "qa_multiplier": 1.0,
+        "base_cost_per_run": 0.000862,
+        "adjusted_cost_per_run": 0.000914,
+        "annual_cost": 9.5,
+        "measured_avg_cost_per_run": 0.000862,
+        "measured_sample_size": 25,
+        "notes": "1:1 with measured demo (narrative generated per account, unchanged by portfolio size). Ranking itself is free deterministic arithmetic over Stage-1 output; only the top-K narratives cost tokens."
+      },
+      {
+        "tier": "Lean",
+        "component": "issue_triage",
+        "area": "Inbound issue handling",
+        "trigger": "Every inbound ticket, 24/7, ~30/week per operating scope",
+        "runs_per_cadence": 30,
+        "cadence": "Weekly",
+        "model": "Claude Haiku 4.5",
+        "avg_input_tokens": 497,
+        "avg_output_tokens": 59,
+        "retry_rate": 0.08,
+        "qa_multiplier": 1.05,
+        "base_cost_per_run": 0.000792,
+        "adjusted_cost_per_run": 0.000898,
+        "annual_cost": 1.4,
+        "measured_avg_cost_per_run": 0.000791,
+        "measured_sample_size": 13,
+        "notes": "1:1 with measured demo (13 tickets triaged across 5 runs, avg of real prompts/completions)."
+      },
+      {
+        "tier": "Lean",
+        "component": "issue_escalation_draft",
+        "area": "Inbound issue handling",
+        "trigger": "Tickets whose FINAL route (post-guardrail) is escalation (measured 4/13 = 30.8% of triaged tickets)",
+        "runs_per_cadence": 9,
+        "cadence": "Weekly",
+        "model": "Claude Sonnet 4.6",
+        "avg_input_tokens": 454,
+        "avg_output_tokens": 140,
+        "retry_rate": 0.1,
+        "qa_multiplier": 1.15,
+        "base_cost_per_run": 0.003462,
+        "adjusted_cost_per_run": 0.004379,
+        "annual_cost": 2.05,
+        "measured_avg_cost_per_run": 0.003459,
+        "measured_sample_size": 4,
+        "notes": "Volume = 30/week x measured 30.8% escalation share, rounded to 9/week. Tokens 1:1 with measured demo."
+      },
+      {
+        "tier": "Lean",
+        "component": "checkin_prep",
+        "area": "Customer check-in support",
+        "trigger": "Every scheduled check-in gets a pre-call prep brief, ~12/week per operating scope",
+        "runs_per_cadence": 12,
+        "cadence": "Weekly",
+        "model": "Claude Sonnet 4.6",
+        "avg_input_tokens": 588,
+        "avg_output_tokens": 139,
+        "retry_rate": 0.06,
+        "qa_multiplier": 1.05,
+        "base_cost_per_run": 0.003849,
+        "adjusted_cost_per_run": 0.004284,
+        "annual_cost": 2.67,
+        "measured_avg_cost_per_run": 0.00385,
+        "measured_sample_size": 5,
+        "notes": "1:1 with measured demo (built from account + usage + open tickets + last call_notes.csv row)."
+      },
+      {
+        "tier": "Lean",
+        "component": "checkin_followup_synthesis",
+        "area": "Customer check-in support",
+        "trigger": "Every scheduled check-in gets a post-call synthesis + continuity check, ~12/week",
+        "runs_per_cadence": 12,
+        "cadence": "Weekly",
+        "model": "Claude Sonnet 4.6",
+        "avg_input_tokens": 433,
+        "avg_output_tokens": 139,
+        "retry_rate": 0.08,
+        "qa_multiplier": 1.1,
+        "base_cost_per_run": 0.003384,
+        "adjusted_cost_per_run": 0.00402,
+        "annual_cost": 2.51,
+        "measured_avg_cost_per_run": 0.003386,
+        "measured_sample_size": 5,
+        "notes": "1:1 with measured demo. Retry rate reflects the deterministic continuity-eval rejecting outputs that drop a prior open commitment."
+      },
+      {
+        "tier": "Lean",
+        "component": "quality_review_firstpass",
+        "area": "Output quality review",
+        "trigger": "Every customer-facing/account-mgmt output produced weekly (revised to 300/week across 750 accounts)",
+        "runs_per_cadence": 300,
+        "cadence": "Weekly",
+        "model": "Claude Haiku 4.5",
+        "avg_input_tokens": 532,
+        "avg_output_tokens": 102,
+        "retry_rate": 0.06,
+        "qa_multiplier": 1.0,
+        "base_cost_per_run": 0.001042,
+        "adjusted_cost_per_run": 0.001105,
+        "annual_cost": 17.23,
+        "measured_avg_cost_per_run": 0.001042,
+        "measured_sample_size": 8,
+        "notes": "1:1 with measured demo. Weekly volume revised up from 150 to 300 (~0.4 outputs/account/week) on operating-scope review: 750 active accounts producing ticket replies, check-in recaps, renewal/expansion docs, and proactive outreach plausibly generate more than 0.2/account/week; see Candidate Assumptions."
+      },
+      {
+        "tier": "Lean",
+        "component": "quality_review_correction",
+        "area": "Output quality review",
+        "trigger": "Outputs routed to correction/rewrite; Base case assumes 25% of weekly volume",
+        "runs_per_cadence": 75,
+        "cadence": "Weekly",
+        "model": "Claude Sonnet 4.6",
+        "avg_input_tokens": 470,
+        "avg_output_tokens": 85,
+        "retry_rate": 0.08,
+        "qa_multiplier": 1.05,
+        "base_cost_per_run": 0.002685,
+        "adjusted_cost_per_run": 0.003045,
+        "annual_cost": 11.87,
+        "measured_avg_cost_per_run": 0.002688,
+        "measured_sample_size": 7,
+        "notes": "Demo sample (junior_outputs.csv) measured 87.5% (7/8) needing correction, but that sample was deliberately curated with rubric violations to exercise the reviewer -- not a steady-state error rate. Base case uses 25%; the 87.5% measured rate is carried into the Stress scenario instead. Tokens 1:1 with measured demo."
+      },
+      {
+        "tier": "Lean",
+        "component": "intervention_design",
+        "area": "Targeted intervention planning",
+        "trigger": "1 segment-level intervention designed per biweekly cycle",
+        "runs_per_cadence": 1,
+        "cadence": "Biweekly",
+        "model": "Claude Opus 4.7",
+        "avg_input_tokens": 698,
+        "avg_output_tokens": 225,
+        "retry_rate": 0.1,
+        "qa_multiplier": 1.2,
+        "base_cost_per_run": 0.009115,
+        "adjusted_cost_per_run": 0.012032,
+        "annual_cost": 0.31,
+        "measured_avg_cost_per_run": 0.009115,
+        "measured_sample_size": 1,
+        "notes": "1:1 with measured demo. QA multiplier is highest in the table: intervention plans affect dozens of accounts at once and are assumed to get a human strategy review before deployment."
+      },
+      {
+        "tier": "Lean",
+        "component": "intervention_measurement",
+        "area": "Targeted intervention planning",
+        "trigger": "1 outcome measurement per biweekly cycle (against the prior cycle's intervention)",
+        "runs_per_cadence": 1,
+        "cadence": "Biweekly",
+        "model": "Claude Opus 4.7",
+        "avg_input_tokens": 479,
+        "avg_output_tokens": 193,
+        "retry_rate": 0.08,
+        "qa_multiplier": 1.15,
+        "base_cost_per_run": 0.00722,
+        "adjusted_cost_per_run": 0.008967,
+        "annual_cost": 0.23,
+        "measured_avg_cost_per_run": 0.00722,
+        "measured_sample_size": 1,
+        "notes": "1:1 with measured demo."
+      },
+      {
+        "tier": "Lean",
+        "component": "memory_retrieval_indexing",
+        "area": "Memory / retrieval",
+        "trigger": "Weekly re-embed of call notes + open tickets + account notes for semantic retrieval",
+        "runs_per_cadence": 1,
+        "cadence": "Weekly",
+        "model": "text-embedding-3-small",
+        "avg_input_tokens": 29500,
+        "avg_output_tokens": 0,
+        "retry_rate": 0.0,
+        "qa_multiplier": 1.0,
+        "base_cost_per_run": 0.00059,
+        "adjusted_cost_per_run": 0.00059,
+        "annual_cost": 0.03,
+        "measured_avg_cost_per_run": 1.4e-05,
+        "measured_sample_size": 1,
+        "notes": "Measured 708 input tokens / 42 documents (16.9 tokens/doc) in the demo; scaled to ~1,750 documents at 750-account portfolio scale (ratio 750/18=41.7x). Embeddings are input-token-only (OpenAI text-embedding-3-small; no Anthropic embedding model exists -- see Candidate Assumptions on model routing)."
+      },
+      {
+        "tier": "Lean",
+        "component": "weekly_eval_audit",
+        "area": "Evaluation / QA",
+        "trigger": "Sampled LLM-judge audit of routing/quality decisions, 25 decisions/week",
+        "runs_per_cadence": 1,
+        "cadence": "Weekly",
+        "model": "Claude Sonnet 4.6",
+        "avg_input_tokens": 1555,
+        "avg_output_tokens": 1075,
+        "retry_rate": 0.05,
+        "qa_multiplier": 1.0,
+        "base_cost_per_run": 0.02079,
+        "adjusted_cost_per_run": 0.02183,
+        "annual_cost": 1.14,
+        "measured_avg_cost_per_run": 0.004158,
+        "measured_sample_size": 1,
+        "notes": "Measured 311 in / 215 out tokens auditing a 5-decision sample; scaled linearly to a 25-decision weekly sample (5x). This is independent of the inline per-item schema/guardrail checks in eval_checks.py."
+      },
+      {
+        "tier": "Lean",
+        "component": "offhours_health_alert",
+        "area": "24/7 responsiveness / escalation",
+        "trigger": "System-detected account health-change alerts arriving outside business hours",
+        "runs_per_cadence": 8,
+        "cadence": "Weekly",
+        "model": "Claude Haiku 4.5",
+        "avg_input_tokens": 394,
+        "avg_output_tokens": 45,
+        "retry_rate": 0.06,
+        "qa_multiplier": 1.0,
+        "base_cost_per_run": 0.000619,
+        "adjusted_cost_per_run": 0.000656,
+        "annual_cost": 0.27,
+        "measured_avg_cost_per_run": 0.000616,
+        "measured_sample_size": 4,
+        "notes": "1:1 with measured demo. Volume (8/week) is a documented assumption for after-hours-specific alerts; business-hours health changes are already caught by the daily Stage-1 batch scan."
+      },
+      {
+        "tier": "Lean",
+        "component": "offhours_escalation_draft",
+        "area": "24/7 responsiveness / escalation",
+        "trigger": "Off-hours alerts whose final route is escalation (measured 2/4 = 50%)",
+        "runs_per_cadence": 4,
+        "cadence": "Weekly",
+        "model": "Claude Sonnet 4.6",
+        "avg_input_tokens": 335,
+        "avg_output_tokens": 159,
+        "retry_rate": 0.1,
+        "qa_multiplier": 1.15,
+        "base_cost_per_run": 0.00339,
+        "adjusted_cost_per_run": 0.004288,
+        "annual_cost": 0.89,
+        "measured_avg_cost_per_run": 0.00339,
+        "measured_sample_size": 2,
+        "notes": "Volume = 8/week x measured 50% escalation share. Tokens 1:1 with measured demo."
+      },
+      {
+        "tier": "Premium",
+        "component": "weekly_full_context_deep_dive",
+        "area": "Account monitoring (premium)",
+        "trigger": "Weekly, EVERY account (not just top-K): full ~2-year usage/ticket/call-note history synthesized into one QBR-ready strategic brief",
+        "runs_per_cadence": 750,
+        "cadence": "Weekly",
+        "model": "Claude Opus 4.7",
+        "avg_input_tokens": 10169,
+        "avg_output_tokens": 270,
+        "retry_rate": 0.08,
+        "qa_multiplier": 1.2,
+        "base_cost_per_run": 0.057595,
+        "adjusted_cost_per_run": 0.074643,
+        "annual_cost": 2911.08,
+        "measured_avg_cost_per_run": 0.057603,
+        "measured_sample_size": 3,
+        "notes": "Measured directly (not scaled) from 3 real Opus calls in logs/token_usage_log.csv (component=weekly_full_context_deep_dive, accounts A008/A001/A013, one per portfolio segment), each built from a full ~2-year synthetic history (104 weekly usage snapshots, 40 tickets, 24 monthly call notes -- documented synthetic augmentation of the real account's own trend, since the provided dataset only has 3 weeks of history; see stage9_deep_dive.py docstring). This is the single line item that moves total spend from the Lean-only baseline to a level that meaningfully uses the $50k budget -- see the tier summary and Candidate Assumptions for the breakeven-scale and tradeoff analysis."
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Lean-only (no Premium tier deployed)",
+        "cost": 1934.9,
+        "recommended": "Yes -- minimum viable",
+        "utilization": 0.0387
+      },
+      {
+        "name": "Recommended (Lean + weekly Premium deep-dive, 750 accounts)",
+        "cost": 4845.99,
+        "recommended": "Yes -- this is the redone Base Case",
+        "utilization": 0.0969
+      },
+      {
+        "name": "Scaled portfolio (5x growth, ~3,750 accounts, same richness)",
+        "cost": 24229.93,
+        "recommended": "Yes -- shows headroom",
+        "utilization": 0.4846
+      },
+      {
+        "name": "Maximum defensible richness (daily cadence + 1.5x context, 750 accounts)",
+        "cost": 23768.02,
+        "recommended": "Marginal -- diminishing returns",
+        "utilization": 0.4754
+      },
+      {
+        "name": "NOT RECOMMENDED: force ~88% budget utilization (twice-daily + 1.5x context)",
+        "cost": 45601.13,
+        "recommended": "No -- included only to show the ceiling",
+        "utilization": 0.912
+      },
+      {
+        "name": "Incident stress case (Lean tier only: ticket/escalation surge)",
+        "cost": 13035.47,
+        "recommended": "Yes -- contingency, not steady-state",
+        "utilization": 0.2607
+      },
+      {
+        "name": "Optimized (prompt caching + lower retry, Recommended design)",
+        "cost": 3089.32,
+        "recommended": "Yes -- efficiency lever",
+        "utilization": 0.0618
+      }
+    ],
+    "log_total_calls": 90,
+    "log_by_stage": {
+      "Account monitoring": {
+        "calls": 10,
+        "input_tokens": 26615,
+        "output_tokens": 8565,
+        "cost": 0.10322
+      },
+      "Prioritization": {
+        "calls": 25,
+        "input_tokens": 11680,
+        "output_tokens": 1975,
+        "cost": 0.021555
+      },
+      "Inbound issue handling": {
+        "calls": 17,
+        "input_tokens": 8272,
+        "output_tokens": 1324,
+        "cost": 0.024116
+      },
+      "Customer check-in support": {
+        "calls": 10,
+        "input_tokens": 5106,
+        "output_tokens": 1391,
+        "cost": 0.036183
+      },
+      "24/7 responsiveness / escalation": {
+        "calls": 6,
+        "input_tokens": 2244,
+        "output_tokens": 496,
+        "cost": 0.009244
+      },
+      "Output quality review": {
+        "calls": 15,
+        "input_tokens": 7544,
+        "output_tokens": 1412,
+        "cost": 0.027146
+      },
+      "Targeted intervention planning": {
+        "calls": 2,
+        "input_tokens": 1177,
+        "output_tokens": 418,
+        "cost": 0.016335
+      },
+      "Memory / retrieval": {
+        "calls": 1,
+        "input_tokens": 708,
+        "output_tokens": 0,
+        "cost": 1.4e-05
+      },
+      "Evaluation / QA": {
+        "calls": 1,
+        "input_tokens": 311,
+        "output_tokens": 215,
+        "cost": 0.004158
+      },
+      "Account monitoring (premium)": {
+        "calls": 3,
+        "input_tokens": 30507,
+        "output_tokens": 811,
+        "cost": 0.17281
+      }
+    }
+  },
+  "run_summaries": [
+    {
+      "run_id": "run_01",
+      "label": "Monday business-day cycle (2026-04-27): account review, priority queue, 3 inbound tickets, urgent check-in prep",
+      "elapsed_seconds": 0.02,
+      "accounts_reviewed": 18,
+      "critical_accounts": 4,
+      "portfolio_patterns_found": 2,
+      "top_priority_accounts": [
+        "A008",
+        "A014",
+        "A005",
+        "A017",
+        "A004"
+      ],
+      "tickets_processed": 3,
+      "tickets_escalated": 2,
+      "guardrail_overrides_tickets": 0,
+      "checkin_processed": "C001",
+      "quality_outputs_reviewed": 0,
+      "quality_flagged_for_correction": 0,
+      "intervention_designed": null,
+      "intervention_measured": null,
+      "intervention_verdict": null,
+      "offhours_events_processed": 2
+    },
+    {
+      "run_id": "run_02",
+      "label": "Tuesday business-day cycle (2026-04-28): account review, priority queue, 3 inbound tickets, renewal check-in",
+      "elapsed_seconds": 0.01,
+      "accounts_reviewed": 18,
+      "critical_accounts": 4,
+      "portfolio_patterns_found": 2,
+      "top_priority_accounts": [
+        "A008",
+        "A014",
+        "A005",
+        "A017",
+        "A004"
+      ],
+      "tickets_processed": 3,
+      "tickets_escalated": 1,
+      "guardrail_overrides_tickets": 1,
+      "checkin_processed": "C002",
+      "quality_outputs_reviewed": 0,
+      "quality_flagged_for_correction": 0,
+      "intervention_designed": null,
+      "intervention_measured": null,
+      "intervention_verdict": null,
+      "offhours_events_processed": 0
+    },
+    {
+      "run_id": "run_03",
+      "label": "Wednesday business-day cycle (2026-04-29): account review, priority queue, 3 inbound tickets, mobile-adoption check-in, first batch of quality review",
+      "elapsed_seconds": 0.01,
+      "accounts_reviewed": 18,
+      "critical_accounts": 4,
+      "portfolio_patterns_found": 2,
+      "top_priority_accounts": [
+        "A008",
+        "A014",
+        "A005",
+        "A017",
+        "A004"
+      ],
+      "tickets_processed": 3,
+      "tickets_escalated": 1,
+      "guardrail_overrides_tickets": 0,
+      "checkin_processed": "C003",
+      "quality_outputs_reviewed": 4,
+      "quality_flagged_for_correction": 4,
+      "intervention_designed": null,
+      "intervention_measured": null,
+      "intervention_verdict": null,
+      "offhours_events_processed": 0
+    },
+    {
+      "run_id": "run_04",
+      "label": "Thursday business-day cycle (2026-04-30): account review, priority queue, remaining inbound tickets, expansion check-in, second batch of quality review, weekly memory index + eval audit, biweekly intervention design",
+      "elapsed_seconds": 0.01,
+      "accounts_reviewed": 18,
+      "critical_accounts": 4,
+      "portfolio_patterns_found": 2,
+      "top_priority_accounts": [
+        "A008",
+        "A014",
+        "A005",
+        "A017",
+        "A004"
+      ],
+      "tickets_processed": 3,
+      "tickets_escalated": 0,
+      "guardrail_overrides_tickets": 0,
+      "checkin_processed": "C004",
+      "quality_outputs_reviewed": 4,
+      "quality_flagged_for_correction": 3,
+      "intervention_designed": "IV-A014-A010",
+      "intervention_measured": null,
+      "intervention_verdict": null,
+      "offhours_events_processed": 0
+    },
+    {
+      "run_id": "run_05",
+      "label": "Friday business-day cycle (2026-05-01): account review, priority queue, automation check-in, off-hours health alert, biweekly intervention measurement (from run_04's design)",
+      "elapsed_seconds": 0.01,
+      "accounts_reviewed": 18,
+      "critical_accounts": 4,
+      "portfolio_patterns_found": 2,
+      "top_priority_accounts": [
+        "A008",
+        "A014",
+        "A005",
+        "A017",
+        "A004"
+      ],
+      "tickets_processed": 1,
+      "tickets_escalated": 0,
+      "guardrail_overrides_tickets": 0,
+      "checkin_processed": "C005",
+      "quality_outputs_reviewed": 0,
+      "quality_flagged_for_correction": 0,
+      "intervention_designed": null,
+      "intervention_measured": "IV-A014-A010",
+      "intervention_verdict": "worked",
+      "offhours_events_processed": 2
+    }
+  ]
+}

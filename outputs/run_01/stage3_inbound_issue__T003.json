@@ -1,0 +1,14 @@
+{
+  "ticket_id": "T003",
+  "llm_route": "scheduled_follow_up",
+  "final_route": "scheduled_follow_up",
+  "guardrail_overridden": false,
+  "guardrail_reason": "No guardrail triggered",
+  "triage": {
+    "ticket_id": "T003",
+    "route": "scheduled_follow_up",
+    "rationale": "severity=Medium, sentiment=negative, issue='Admin reports mobile users cannot complete onboarding steps'",
+    "draft_reply": ""
+  },
+  "escalation_packet": null
+}

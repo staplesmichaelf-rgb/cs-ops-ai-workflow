@@ -1,0 +1,21 @@
+{
+  "ticket_id": "T006",
+  "llm_route": "escalation",
+  "final_route": "escalation",
+  "guardrail_overridden": false,
+  "guardrail_reason": "High severity + negative/concerned sentiment",
+  "triage": {
+    "ticket_id": "T006",
+    "route": "escalation",
+    "rationale": "severity=High, sentiment=negative, issue='Customer says team has stopped using the platform and needs a reset'",
+    "draft_reply": ""
+  },
+  "escalation_packet": {
+    "ticket_id": "T006",
+    "root_cause_hypothesis": "Likely continuation of prior issue: No recent champion identified",
+    "urgency_justification": "High severity, negative sentiment, account contract value $16000; prior open follow-up: Identify new sponsor and propose reset",
+    "recommended_resolution_path": "Engage CSM + Manager within 24 hours; confirm root cause and commit to a dated fix.",
+    "suggested_owner": "Manager",
+    "customer_holding_message": "We understand the urgency on 'Customer says team has stopped using the platform and needs a reset' and have escalated internally; you'll have a concrete update within 24 hours."
+  }
+}

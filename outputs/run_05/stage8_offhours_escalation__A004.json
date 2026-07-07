@@ -1,0 +1,22 @@
+{
+  "account_id": "A004",
+  "event": {
+    "account_id": "A004",
+    "drop_pct": 40.0,
+    "first_active_users": 25,
+    "last_active_users": 15,
+    "detected_at": "2026-04-27T02:14:00Z"
+  },
+  "llm_route": "escalation",
+  "final_route": "escalation",
+  "guardrail_overridden": false,
+  "guardrail_reason": "No guardrail triggered",
+  "escalation_packet": {
+    "ticket_id": "ALERT-A004",
+    "root_cause_hypothesis": "Likely continuation of prior issue: No human-filed ticket; system-detected usage decline from 25 to 15 active users.",
+    "urgency_justification": "High severity, unknown sentiment, account contract value $18000; prior open follow-up: None on file",
+    "recommended_resolution_path": "Engage CSM + Manager within 24 hours; confirm root cause and commit to a dated fix.",
+    "suggested_owner": "Manager",
+    "customer_holding_message": "We understand the urgency on 'Automated health monitor detected a 40.0% active-user drop (off-hours)' and have escalated internally; you'll have a concrete update within 24 hours."
+  }
+}

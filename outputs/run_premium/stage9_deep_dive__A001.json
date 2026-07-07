@@ -1,0 +1,24 @@
+{
+  "account_id": "A001",
+  "two_year_trajectory_summary": "Over the trailing ~2 years, Acme Retail usage trend has been declining, currently at health score 72 (was 81). 41 tickets and 25 check-in calls on record.",
+  "recurring_themes": [
+    "champion transition (8 tickets over 2 years)",
+    "reporting/export accuracy (8 tickets over 2 years)",
+    "renewal/usage review (6 tickets over 2 years)"
+  ],
+  "key_inflection_points": [
+    "Most recent quarter: health moved from 81 to 72."
+  ],
+  "expansion_readiness": {
+    "score": 15,
+    "rationale": "Expansion signal on file: low; NPS 6."
+  },
+  "renewal_strategy": "Renewal 2026-07-15: lead with champion transition resolution proof points.",
+  "relationship_health": "At risk -- needs executive-level relationship investment.",
+  "recommended_90_day_playbook": [
+    "Week 1-2: Executive relationship check-in referencing full account history, not just this quarter.",
+    "Week 3-6: Address top recurring theme with a dedicated remediation or enablement plan.",
+    "Week 7-12: Revisit expansion/renewal conversation with a 2-year value narrative."
+  ],
+  "confidence": 0.8
+}
